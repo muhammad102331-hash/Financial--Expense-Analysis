@@ -2,30 +2,7 @@
 
 > A complete end-to-end financial data analysis project covering expense tracking, profitability insights, department performance, and a Power BI dashboard model.
 
----
 
-## 📁 Project Structure
-
-```
-Financial Expense Analysis/
-├── README.md
-├── data/
-│   └── raw/
-│       └── financialexpense.csv
-├── notebooks/
-│   └── fancial_expense.ipynb
-├── powerbi/
-│   └── fanexpense.pbix
-└── reports/
-    ├── figures/
-    │   ├── business_insights_report.png
-    │   ├── ytd_trend_chart.png
-    │   └── scorecard_table.png
-    └── screenshots/
-        └── Screenshot .png
-```
-
----
 
 ## � Dashboard Screenshots
 
@@ -148,81 +125,6 @@ Financial Expense Analysis/
 
 5. **📚 Measure Training ROI**
    $112K in training spend returned only $23K in associated profit. Introduce training effectiveness metrics to justify or restructure this investment.
-
----
-
-## 🛠️ Power BI Model — MESURES Table
-
-A calculated table named **`MESURES`** was built with **22 DAX measures** organized into 4 folders:
-
-### 📊 Core KPIs
-| Measure | Description |
-|---------|-------------|
-| Total Revenue | Sum of all revenue |
-| Total Expense | Sum of all expenses |
-| Total Profit | Revenue minus Expense |
-| Transaction Count | Count of all rows |
-
-### 📈 Profitability
-| Measure | Description |
-|---------|-------------|
-| Profit Margin % | Net profit as % of revenue |
-| Expense Ratio % | Expense as % of revenue |
-| Avg Profit per Transaction | Total Profit ÷ Transaction Count |
-| Avg Revenue per Transaction | Total Revenue ÷ Transaction Count |
-| Avg Expense per Transaction | Total Expense ÷ Transaction Count |
-
-### 📅 Time Intelligence
-| Measure | Description |
-|---------|-------------|
-| Revenue MTD | Month-to-date revenue |
-| Revenue QTD | Quarter-to-date revenue |
-| Revenue YTD | Year-to-date revenue |
-| Expense YTD | Year-to-date expense |
-| Profit YTD | Year-to-date profit |
-| Revenue MoM Change | Month-over-month revenue change ($) |
-| Revenue MoM Change % | Month-over-month revenue change (%) |
-
-### 🚨 Risk & Efficiency
-| Measure | Description |
-|---------|-------------|
-| High Expense Transactions | Count where ExpenseRatio > threshold |
-| Cost Efficiency Score | Efficiency rating (0–100) |
-| Expense Ratio Status | Text label: Healthy / Watch / Critical |
-| Expense to Revenue Ratio | Decimal ratio (0–1) for gauges |
-| Avg Row-Level Expense Ratio % | Row-level average expense ratio |
-| Row BG Color | Hex color for conditional table formatting |
-
-### Row Color Logic (`[Row BG Color]`)
-| Condition | Color | Status |
-|-----------|-------|--------|
-| ExpenseRatio > 70% | `#FFD5D5` (red tint) | 🔴 Critical |
-| ExpenseRatio > 40% | `#FFF3CD` (yellow tint) | 🟡 Watch |
-| ExpenseRatio ≤ 40% | `#D5F5E3` (green tint) | 🟢 Healthy |
-
----
-
-## 📊 Power BI Dashboard Visuals
-
-### 1. YTD Trend Line Chart
-- **Visual:** Line Chart
-- **X-axis:** `Date` (Month level)
-- **Values:** `[Revenue YTD]`, `[Expense YTD]`, `[Profit YTD]`
-- **Colors:** Green / Red / Blue
-- Add a **Date Slicer** to make it interactive
-
-### 2. Department Donut Charts
-- Three donut charts: Expense by Dept / Revenue by Dept / Profit by Dept
-- Use `[Total Expense]`, `[Total Revenue]`, `[Profit Margin %]` as values
-- Legend = `Department`
-
-### 3. Row-Shaded Scorecard Table
-- **Visual:** Table (not Matrix)
-- Columns: Department, Total Revenue, Total Expense, Total Profit, Profit Margin %, Expense Ratio Status
-- Background color = `[Row BG Color]` applied via **Field Value** conditional formatting on each column
-
-### 4. KPI Cards (4 tiles)
-- Total Revenue | Total Expense | Total Profit | Profit Margin %
 
 ---
 
