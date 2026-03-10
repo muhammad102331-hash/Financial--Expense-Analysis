@@ -1,0 +1,3001 @@
+Date,Department,Category,ExpenseAmount,Revenue
+2023-01-21,Sales,Travel,1325.26,5258.7
+2023-11-27,Marketing,Campaigns,1128.19,3301.82
+2023-07-11,IT,Cloud Services,1323.95,4287.36
+2023-01-22,Operations,Supplies,1892.73,5998.22
+2023-07-07,Operations,Logistics,650.37,2692.01
+2023-06-24,Finance,Consulting,1150.86,2218.69
+2023-11-03,Sales,Commissions,1159.53,6424.89
+2023-10-01,Operations,Maintenance,1814.81,10366.2
+2023-02-22,Sales,Client Meetings,991.59,4157.43
+2023-09-21,Sales,Commissions,1443.0,5199.38
+2023-01-02,Finance,Auditing,1205.64,2072.69
+2023-09-17,Finance,Consulting,694.79,1014.14
+2023-09-27,HR,Training,303.61,414.01
+2023-09-09,Finance,Compliance,739.03,967.27
+2024-02-14,IT,Software,1790.14,5724.65
+2023-02-10,Sales,Travel,1009.71,4431.43
+2023-05-09,IT,Software,1483.67,3038.67
+2023-03-22,Marketing,Campaigns,1241.57,4197.01
+2023-02-10,Marketing,Advertising,1566.15,5868.24
+2023-02-02,Operations,Supplies,1739.0,5776.28
+2023-02-04,Finance,Auditing,1203.13,2129.53
+2023-05-11,IT,Cloud Services,2008.59,5807.19
+2024-01-28,HR,Employee Welfare,660.7,893.05
+2024-01-15,HR,Training,927.44,851.1
+2024-02-11,Operations,Logistics,2043.14,9770.14
+2023-02-05,Marketing,Advertising,1339.67,5086.9
+2023-05-14,Marketing,Campaigns,1500.48,4384.05
+2023-11-27,Sales,Client Meetings,1504.47,6729.55
+2024-01-12,Sales,Travel,961.9,5235.7
+2023-08-21,Operations,Logistics,1530.14,6079.11
+2023-11-03,Finance,Compliance,646.16,1002.17
+2023-06-09,Marketing,Branding,1193.12,3619.71
+2023-09-25,Operations,Logistics,1660.22,6358.31
+2023-04-23,HR,Employee Welfare,662.1,626.76
+2023-02-23,Operations,Maintenance,1691.76,5480.02
+2024-02-07,Operations,Logistics,2693.02,13432.51
+2023-05-03,IT,Hardware,1928.56,4075.51
+2024-01-07,Finance,Auditing,1187.98,2758.61
+2023-07-20,Finance,Compliance,1128.11,1812.24
+2023-09-16,Finance,Auditing,1135.87,2156.07
+2023-05-28,Marketing,Campaigns,1629.17,5313.23
+2024-02-21,Sales,Travel,1343.27,6303.57
+2023-05-31,HR,Recruitment,861.53,1059.55
+2023-09-20,HR,Employee Welfare,812.22,1068.22
+2024-01-20,HR,Recruitment,381.58,346.1
+2023-02-06,Sales,Travel,1201.37,7385.91
+2023-05-11,Operations,Logistics,2208.08,12060.71
+2024-02-12,Finance,Auditing,783.21,1706.62
+2023-04-22,Operations,Supplies,2022.5,6924.98
+2023-12-15,Marketing,Advertising,1929.53,5038.12
+2023-06-18,Finance,Consulting,280.14,406.2
+2024-02-02,Sales,Travel,932.41,4173.64
+2023-06-25,Sales,Commissions,886.7,3352.62
+2024-01-10,Marketing,Branding,1701.64,4340.6
+2023-09-21,Finance,Consulting,997.14,1936.07
+2023-10-13,HR,Recruitment,735.56,959.52
+2023-01-04,Operations,Logistics,1664.71,5353.13
+2023-06-21,Operations,Logistics,1012.16,5758.43
+2023-08-21,IT,Hardware,1416.2,4502.97
+2023-10-29,IT,Software,1767.75,5656.77
+2024-02-20,Marketing,Advertising,1260.85,4579.46
+2023-10-08,Marketing,Branding,1174.91,3302.03
+2023-05-31,Finance,Consulting,1158.78,1635.37
+2024-01-21,Marketing,Branding,973.27,2608.93
+2023-06-19,Operations,Logistics,1267.08,6760.22
+2024-02-13,Marketing,Branding,1794.0,5742.1
+2024-01-06,Sales,Client Meetings,1004.52,4534.37
+2023-11-18,Sales,Client Meetings,1129.41,5438.59
+2023-05-05,Finance,Compliance,1578.66,3419.46
+2023-11-01,HR,Training,355.46,308.14
+2023-09-21,Finance,Compliance,776.72,1624.58
+2023-04-13,Sales,Travel,1069.01,4015.25
+2023-11-04,IT,Hardware,2303.98,4490.73
+2023-06-07,HR,Training,772.32,671.59
+2023-02-27,Marketing,Branding,1076.06,4032.41
+2023-04-28,HR,Training,943.55,1278.05
+2023-07-11,IT,Software,1601.65,4134.7
+2023-09-04,Finance,Auditing,1561.2,2047.57
+2023-08-06,HR,Employee Welfare,627.1,871.43
+2023-04-10,IT,Cloud Services,2202.0,4425.59
+2023-11-21,Finance,Auditing,1408.1,3122.63
+2024-01-29,Sales,Commissions,749.54,4030.72
+2023-01-16,HR,Recruitment,988.92,880.94
+2024-01-19,HR,Recruitment,735.65,955.02
+2023-06-28,Sales,Client Meetings,864.97,5156.86
+2023-03-06,Sales,Commissions,1226.25,7827.85
+2023-12-03,HR,Employee Welfare,713.5,936.2
+2023-03-31,IT,Hardware,1266.49,2863.45
+2023-04-24,Marketing,Advertising,1983.76,6411.71
+2023-10-04,IT,Software,1484.97,4753.93
+2023-08-15,Sales,Client Meetings,1656.17,10717.95
+2023-04-06,Sales,Client Meetings,619.95,2803.65
+2023-10-06,Finance,Auditing,1191.12,2471.46
+2023-09-30,Operations,Supplies,1203.68,5528.13
+2023-06-26,Sales,Travel,1365.57,4998.61
+2024-02-07,IT,Software,1383.65,2610.85
+2024-01-02,Sales,Client Meetings,1108.27,4155.86
+2024-01-31,IT,Cloud Services,2259.27,5067.54
+2023-02-26,Marketing,Advertising,1590.23,3664.26
+2023-07-05,IT,Hardware,1750.15,3213.86
+2023-11-27,HR,Recruitment,720.75,666.18
+2023-03-15,Sales,Travel,1655.29,9949.79
+2023-06-17,Operations,Logistics,1558.99,5217.11
+2023-05-02,HR,Employee Welfare,863.91,816.88
+2023-12-31,IT,Software,1667.07,3844.19
+2023-11-23,Sales,Travel,740.32,4781.0
+2023-12-30,Sales,Client Meetings,1118.87,5790.4
+2023-12-12,Marketing,Branding,1953.59,5263.87
+2023-05-06,Finance,Compliance,856.45,1131.21
+2024-01-18,Sales,Travel,731.51,3984.98
+2023-07-10,Operations,Maintenance,1871.95,8311.15
+2024-02-26,Operations,Logistics,1703.7,7373.78
+2023-07-22,HR,Recruitment,678.28,1018.61
+2023-05-27,Sales,Commissions,1453.52,9314.04
+2024-02-19,HR,Employee Welfare,908.52,1414.57
+2023-09-16,Finance,Consulting,1239.82,2768.82
+2023-06-05,Operations,Maintenance,1620.45,6572.98
+2023-05-16,HR,Training,829.38,907.69
+2024-02-21,HR,Recruitment,723.63,822.09
+2024-02-01,IT,Software,2203.56,6867.17
+2023-11-08,IT,Hardware,1004.91,3080.05
+2023-01-05,Marketing,Advertising,1943.82,4174.28
+2023-03-04,Operations,Supplies,1789.78,7536.9
+2023-06-26,Marketing,Campaigns,967.55,3491.88
+2023-11-07,HR,Recruitment,400.93,586.4
+2023-12-17,Operations,Logistics,1416.93,7332.26
+2023-07-21,Marketing,Advertising,1865.38,6770.15
+2023-03-19,Operations,Logistics,1917.11,7100.24
+2024-01-04,Operations,Maintenance,1303.29,6769.16
+2023-03-13,HR,Employee Welfare,554.83,474.92
+2023-11-02,HR,Training,879.24,1278.04
+2023-08-10,Finance,Auditing,977.11,2066.74
+2023-04-13,Operations,Maintenance,2287.1,8046.49
+2023-10-21,Sales,Client Meetings,1422.7,7574.82
+2023-11-04,HR,Training,521.9,644.11
+2023-01-30,Operations,Maintenance,1715.17,8283.65
+2023-12-06,Marketing,Advertising,1328.43,3887.57
+2023-02-22,HR,Training,799.4,871.46
+2023-04-21,Finance,Compliance,545.17,762.8
+2024-02-04,Marketing,Branding,1638.2,5330.01
+2023-04-03,Sales,Travel,1148.39,7371.87
+2023-02-20,IT,Hardware,1858.18,3365.72
+2024-02-09,IT,Hardware,1194.19,3072.73
+2023-01-12,IT,Software,1290.37,2657.51
+2023-03-14,HR,Recruitment,994.12,901.12
+2023-08-27,Operations,Supplies,1681.36,7619.04
+2023-10-30,Marketing,Campaigns,1392.71,3853.42
+2023-01-28,Finance,Consulting,1008.91,1673.2
+2024-02-11,HR,Recruitment,733.37,886.21
+2023-10-01,Sales,Travel,937.85,4541.3
+2023-01-28,Marketing,Campaigns,1063.16,2271.06
+2023-08-19,Operations,Logistics,1289.77,4373.43
+2023-03-09,Finance,Auditing,1054.56,1733.18
+2023-05-26,Operations,Logistics,2046.07,6925.3
+2023-08-24,Finance,Consulting,1521.12,2126.2
+2023-01-06,Operations,Logistics,2246.21,12531.71
+2023-05-30,HR,Employee Welfare,433.57,434.54
+2023-04-22,Finance,Compliance,1140.74,1635.3
+2023-11-07,Marketing,Branding,1057.14,3822.79
+2023-01-31,Marketing,Campaigns,1151.61,3269.09
+2023-03-16,Sales,Commissions,1217.41,7421.95
+2024-01-04,Finance,Consulting,1226.97,2196.28
+2023-07-22,Finance,Compliance,1141.59,2143.15
+2023-10-27,Marketing,Advertising,1610.61,3976.81
+2023-01-20,HR,Training,515.05,522.54
+2023-05-22,Operations,Supplies,1932.76,7594.4
+2023-09-16,IT,Hardware,1475.22,2696.31
+2023-09-18,HR,Training,464.83,411.67
+2023-11-17,Sales,Client Meetings,1460.17,5718.71
+2023-09-22,Operations,Logistics,1426.3,6786.63
+2023-03-10,Finance,Compliance,946.7,2042.09
+2023-11-30,Sales,Client Meetings,1213.2,7641.7
+2023-01-01,Marketing,Advertising,1163.86,3996.73
+2023-11-24,Finance,Auditing,689.54,1485.39
+2023-06-14,IT,Hardware,1693.55,5032.99
+2024-02-14,Marketing,Branding,1491.83,5570.74
+2023-11-24,Operations,Logistics,2378.87,10313.99
+2023-05-05,Finance,Compliance,1206.23,1912.46
+2023-11-05,Operations,Logistics,1162.29,6505.9
+2023-07-17,Marketing,Campaigns,795.53,3016.41
+2023-06-06,Marketing,Branding,1446.17,4326.58
+2024-02-15,Finance,Compliance,896.18,1892.45
+2023-10-16,Finance,Auditing,727.15,942.55
+2023-01-10,Finance,Consulting,795.75,1427.18
+2023-10-30,HR,Recruitment,681.17,987.32
+2023-06-06,Sales,Commissions,890.36,4558.26
+2024-02-15,IT,Cloud Services,2030.34,5505.73
+2023-10-26,Marketing,Branding,1175.47,3735.94
+2023-05-14,Sales,Commissions,1134.01,5332.73
+2023-12-29,HR,Training,721.07,685.31
+2023-04-14,IT,Hardware,1399.19,4278.97
+2024-01-11,Sales,Travel,1038.37,3706.02
+2023-02-20,HR,Recruitment,980.34,1343.3
+2023-09-24,Operations,Supplies,2227.26,9727.03
+2024-02-28,Finance,Auditing,1013.93,1943.23
+2023-05-17,Operations,Logistics,2122.58,7864.3
+2023-09-01,Operations,Logistics,1285.32,5913.7
+2024-01-21,Marketing,Branding,1415.37,4158.72
+2023-12-30,Marketing,Branding,1387.12,5191.91
+2023-06-29,Finance,Auditing,1193.87,2044.43
+2023-06-03,Operations,Logistics,1367.37,4355.57
+2023-12-03,IT,Software,1839.71,5871.62
+2023-12-26,Operations,Supplies,1712.44,7716.12
+2023-08-03,Operations,Logistics,2137.35,9195.6
+2023-10-13,Marketing,Branding,1142.11,4118.25
+2023-09-14,Marketing,Branding,1151.05,4024.0
+2023-08-10,HR,Training,410.89,510.71
+2023-09-21,Sales,Travel,1982.18,12062.25
+2024-01-15,Marketing,Branding,1611.07,5705.38
+2024-01-26,Sales,Client Meetings,779.76,4270.56
+2023-09-12,Operations,Logistics,1373.14,4398.46
+2023-08-27,Finance,Auditing,817.92,1533.6
+2023-10-18,Marketing,Advertising,1905.55,4835.74
+2024-02-04,Finance,Consulting,1110.24,1875.15
+2023-01-07,IT,Hardware,1253.54,3384.38
+2023-03-26,Operations,Maintenance,1276.1,4111.14
+2023-01-02,IT,Cloud Services,873.83,2722.81
+2023-08-22,IT,Cloud Services,2161.76,6458.6
+2024-01-28,Marketing,Campaigns,1728.4,4986.49
+2023-12-08,Sales,Commissions,971.24,5671.33
+2023-08-03,Operations,Supplies,1785.2,9478.7
+2023-04-25,Operations,Supplies,1682.73,7628.88
+2023-09-03,Operations,Supplies,1104.92,5404.89
+2023-01-29,Finance,Consulting,1185.82,1713.99
+2023-02-11,IT,Cloud Services,1545.24,4040.46
+2023-01-17,Finance,Consulting,1328.02,2254.54
+2023-12-08,Finance,Consulting,859.66,1210.26
+2023-05-14,Operations,Maintenance,1797.58,9216.04
+2023-06-22,HR,Recruitment,499.37,720.81
+2023-05-02,IT,Hardware,1691.36,4030.61
+2023-10-19,HR,Training,608.66,849.15
+2023-09-24,IT,Software,1574.46,3437.11
+2023-11-06,Sales,Travel,1384.84,6824.72
+2023-03-10,Finance,Consulting,1375.24,2451.31
+2023-12-03,HR,Employee Welfare,767.93,919.5
+2023-07-20,IT,Cloud Services,930.31,2703.82
+2023-08-05,IT,Software,1567.44,4400.42
+2023-02-08,HR,Recruitment,610.86,546.52
+2023-11-01,HR,Recruitment,830.95,779.86
+2023-11-07,HR,Recruitment,567.59,689.81
+2024-01-09,Sales,Client Meetings,1541.32,8341.16
+2023-03-30,Operations,Supplies,1953.77,9565.62
+2023-10-15,Marketing,Branding,1381.65,4656.2
+2023-10-09,Operations,Maintenance,1507.3,7059.36
+2023-11-11,HR,Employee Welfare,741.11,1126.39
+2024-01-07,HR,Employee Welfare,631.12,913.91
+2023-07-07,HR,Employee Welfare,432.47,513.07
+2023-06-20,Marketing,Advertising,1500.34,4068.6
+2023-12-15,Sales,Commissions,1287.0,7059.15
+2023-06-10,IT,Hardware,776.37,2390.41
+2023-02-03,HR,Training,484.32,414.24
+2023-10-01,IT,Software,610.64,1928.78
+2023-09-02,Marketing,Campaigns,1160.9,3440.46
+2024-01-12,Sales,Commissions,1577.73,9158.42
+2023-06-26,Operations,Maintenance,2324.82,8016.64
+2023-11-20,Finance,Consulting,869.28,1767.08
+2023-03-14,IT,Software,1672.53,3201.56
+2023-10-20,Operations,Maintenance,1562.61,8239.86
+2023-08-14,Marketing,Branding,1610.51,3866.3
+2023-03-13,Sales,Commissions,1227.22,7766.09
+2024-02-29,Finance,Auditing,967.95,1414.51
+2023-01-05,Marketing,Branding,1166.29,2570.63
+2023-06-27,Operations,Logistics,1511.08,6763.92
+2023-06-09,Operations,Maintenance,1177.68,5183.12
+2024-02-02,IT,Software,2384.02,7247.86
+2023-11-19,Marketing,Advertising,1645.95,4265.18
+2023-01-25,IT,Software,1474.12,3797.75
+2023-05-04,Marketing,Branding,1270.81,3521.2
+2023-02-06,Marketing,Advertising,1348.53,3366.38
+2023-03-22,IT,Software,1263.38,2327.49
+2023-02-25,IT,Hardware,1952.11,5354.97
+2023-08-25,Marketing,Advertising,1447.71,4952.68
+2023-09-26,Marketing,Advertising,1244.59,4488.76
+2023-06-19,Operations,Logistics,1554.73,5341.68
+2023-02-14,Marketing,Branding,1398.28,5130.75
+2023-01-23,Marketing,Campaigns,1280.44,2700.79
+2023-12-22,Marketing,Advertising,1103.49,3422.05
+2023-01-12,IT,Software,1685.61,2965.96
+2023-12-26,IT,Hardware,1744.7,3733.15
+2023-06-12,Sales,Travel,614.67,2388.22
+2023-11-15,Marketing,Branding,1317.86,3697.75
+2023-10-05,Finance,Auditing,917.52,2084.8
+2024-01-09,Sales,Client Meetings,1385.97,6289.05
+2023-07-29,HR,Employee Welfare,829.48,1217.27
+2023-01-07,IT,Cloud Services,1637.66,3027.12
+2024-01-02,Operations,Supplies,1447.58,6469.73
+2023-08-14,Marketing,Campaigns,1148.27,4472.3
+2024-02-01,Operations,Maintenance,2450.48,13370.73
+2023-06-24,IT,Software,1812.78,5022.76
+2023-01-27,Finance,Compliance,876.32,1925.72
+2023-03-25,Finance,Auditing,971.35,1641.0
+2024-01-22,Operations,Logistics,1930.53,7707.19
+2023-11-16,HR,Training,548.19,803.12
+2023-09-28,Sales,Client Meetings,971.51,4774.56
+2023-02-19,Marketing,Branding,1280.45,4442.95
+2023-06-30,Marketing,Advertising,937.79,3508.54
+2023-08-10,HR,Employee Welfare,639.73,591.41
+2023-08-24,Operations,Supplies,1107.8,4229.99
+2023-08-02,Operations,Supplies,1427.55,6739.91
+2023-12-10,IT,Hardware,1325.85,3181.88
+2023-04-05,IT,Software,1330.39,3768.76
+2023-08-05,Marketing,Advertising,525.37,1916.68
+2023-03-29,Finance,Auditing,993.96,1409.03
+2023-02-15,Sales,Travel,1000.12,3927.97
+2024-02-28,Finance,Consulting,847.63,1076.95
+2023-01-02,Sales,Travel,832.27,4246.86
+2023-06-15,Operations,Logistics,1089.43,5101.1
+2023-05-23,Finance,Consulting,723.17,1067.52
+2023-03-14,Sales,Travel,1228.08,4489.76
+2023-07-23,Operations,Supplies,2033.46,11187.3
+2024-01-18,HR,Training,753.01,675.97
+2023-11-10,Sales,Client Meetings,1548.16,9059.07
+2023-01-12,Marketing,Campaigns,1911.99,4865.6
+2023-10-28,IT,Software,1574.22,4208.85
+2023-08-09,Marketing,Campaigns,1890.51,6657.34
+2024-02-06,Marketing,Branding,1265.32,4145.04
+2023-08-31,IT,Software,1183.74,3279.35
+2023-07-26,IT,Hardware,1494.92,3193.93
+2023-01-24,Sales,Travel,1283.11,6128.73
+2023-01-20,Sales,Client Meetings,1355.43,6796.86
+2023-09-07,HR,Recruitment,1098.93,1496.94
+2023-12-01,Sales,Client Meetings,1286.9,7981.47
+2023-09-03,Finance,Compliance,1163.08,1916.62
+2023-01-18,Marketing,Advertising,807.87,2614.92
+2023-03-28,Operations,Maintenance,1468.21,7132.35
+2023-01-02,Finance,Consulting,1347.08,1960.61
+2023-11-12,IT,Hardware,881.07,2077.14
+2023-03-25,Finance,Compliance,987.39,1876.43
+2023-03-07,Finance,Auditing,1093.57,2391.23
+2024-02-28,IT,Cloud Services,1467.43,3885.87
+2023-01-10,Sales,Travel,942.97,3508.32
+2023-04-03,Finance,Consulting,809.96,1315.35
+2023-06-20,Finance,Auditing,610.85,1395.48
+2023-10-11,Operations,Supplies,1488.29,4835.46
+2023-04-30,IT,Cloud Services,1379.39,4080.92
+2023-07-26,Sales,Commissions,1772.38,9171.06
+2023-10-09,Marketing,Advertising,1226.13,2661.7
+2023-09-02,Marketing,Branding,1183.0,2672.87
+2023-10-03,Operations,Logistics,2381.57,13846.18
+2023-05-06,Marketing,Campaigns,1590.63,6065.48
+2023-06-27,HR,Recruitment,644.4,700.28
+2024-01-19,Finance,Compliance,1271.47,1784.29
+2023-12-07,Sales,Client Meetings,1345.39,5087.87
+2023-01-05,IT,Hardware,1104.97,3530.4
+2023-05-25,HR,Recruitment,661.52,951.42
+2023-11-24,Operations,Maintenance,2501.42,13252.22
+2023-05-22,Sales,Travel,1346.93,6305.76
+2023-03-31,IT,Software,1552.89,3529.5
+2023-06-10,HR,Training,397.76,450.65
+2023-09-02,IT,Software,1849.13,4808.7
+2023-05-12,Operations,Maintenance,1564.93,7750.34
+2023-03-23,Finance,Consulting,1241.02,2740.33
+2023-11-06,Marketing,Advertising,1283.31,4194.3
+2023-03-06,IT,Cloud Services,1547.09,3557.83
+2023-11-01,IT,Cloud Services,1128.23,2897.89
+2023-09-24,Marketing,Branding,615.54,1961.23
+2023-01-03,Finance,Consulting,827.96,1528.21
+2024-02-16,HR,Training,1042.07,894.58
+2023-10-20,HR,Recruitment,435.07,442.54
+2023-02-12,Sales,Commissions,686.76,3979.53
+2023-07-22,Finance,Consulting,936.83,1564.95
+2023-05-21,Sales,Travel,1281.02,5834.9
+2023-02-21,HR,Training,384.51,508.5
+2023-06-05,IT,Cloud Services,1463.12,3743.75
+2023-05-12,HR,Training,501.73,718.82
+2023-09-20,Finance,Compliance,1235.19,2464.96
+2023-11-08,HR,Employee Welfare,974.44,1375.18
+2023-02-05,IT,Hardware,1583.36,3779.14
+2023-06-22,Finance,Compliance,884.59,1719.47
+2024-01-10,Marketing,Advertising,1717.44,5578.9
+2023-09-28,IT,Hardware,1996.98,5324.88
+2023-05-05,HR,Recruitment,737.0,1099.79
+2023-06-01,Operations,Supplies,1309.47,7033.23
+2023-07-21,Sales,Commissions,858.0,5086.71
+2023-06-24,Marketing,Branding,2074.23,5234.17
+2023-06-10,Sales,Client Meetings,805.64,3343.56
+2023-06-09,Operations,Supplies,1684.92,8209.77
+2023-03-18,Operations,Supplies,1605.42,7633.89
+2024-01-09,Finance,Auditing,799.08,1391.56
+2023-10-07,Operations,Logistics,2349.63,8215.88
+2023-04-19,Marketing,Branding,1560.43,3499.98
+2023-06-13,IT,Software,1397.45,2847.73
+2023-09-26,Operations,Maintenance,2150.8,9789.29
+2023-01-27,HR,Recruitment,408.08,530.88
+2023-02-27,Finance,Consulting,726.18,1176.15
+2023-08-03,Finance,Consulting,1183.24,1974.54
+2023-04-26,Finance,Auditing,996.93,1320.89
+2023-02-05,Sales,Client Meetings,1199.74,7660.35
+2023-04-16,IT,Cloud Services,1246.51,2362.15
+2024-02-04,Operations,Maintenance,1884.49,5942.44
+2023-01-05,Sales,Commissions,848.08,4843.82
+2023-05-01,Sales,Travel,1074.38,5924.86
+2023-10-15,Sales,Client Meetings,1403.88,5451.46
+2023-08-14,Sales,Client Meetings,966.49,3565.7
+2023-12-27,Sales,Travel,967.74,3641.54
+2023-11-27,Marketing,Advertising,941.84,3376.97
+2023-05-23,Finance,Compliance,1112.25,2593.25
+2023-01-12,IT,Hardware,1301.06,4092.99
+2023-08-04,HR,Training,593.57,726.16
+2023-03-08,Finance,Consulting,1291.58,2729.4
+2023-03-07,Sales,Client Meetings,1115.64,4419.45
+2023-07-25,Marketing,Branding,1081.42,4170.06
+2023-10-16,HR,Recruitment,546.3,821.85
+2023-04-20,Finance,Auditing,1657.3,3695.99
+2024-01-25,Finance,Auditing,1071.73,1519.8
+2024-01-27,IT,Hardware,1456.64,3594.05
+2023-01-12,Sales,Travel,1135.16,7262.12
+2023-01-31,Sales,Travel,1146.6,5754.14
+2023-12-15,HR,Recruitment,713.88,608.75
+2023-10-14,HR,Employee Welfare,534.45,472.55
+2023-09-24,Marketing,Branding,1103.78,3816.48
+2023-03-24,Operations,Maintenance,1640.56,5923.72
+2023-09-20,IT,Software,1234.08,3440.91
+2023-09-17,Sales,Travel,1415.88,7645.17
+2023-11-04,Operations,Logistics,1027.38,5055.15
+2023-06-27,Finance,Compliance,1228.11,1720.79
+2023-01-07,Sales,Commissions,767.99,3898.73
+2023-08-17,Finance,Consulting,943.81,1583.75
+2024-02-09,IT,Hardware,1287.3,2289.84
+2023-11-10,IT,Hardware,1353.97,2754.71
+2023-08-01,IT,Software,1850.71,3790.79
+2023-06-09,IT,Software,1314.84,3263.14
+2023-11-04,Marketing,Advertising,679.95,1753.47
+2023-07-15,IT,Hardware,2272.71,6924.92
+2024-02-17,Sales,Client Meetings,495.05,2415.01
+2024-02-01,IT,Hardware,1333.15,2599.26
+2023-08-30,Operations,Logistics,1584.25,5154.75
+2023-10-11,Sales,Travel,1055.9,5714.14
+2024-02-05,HR,Employee Welfare,415.1,368.6
+2023-03-10,IT,Cloud Services,1396.6,3988.91
+2023-03-28,Operations,Maintenance,1571.26,7988.39
+2024-02-12,IT,Cloud Services,1533.77,2926.5
+2024-02-19,Operations,Logistics,652.54,2577.96
+2023-07-30,Marketing,Campaigns,1395.26,4591.04
+2023-11-16,Sales,Commissions,1512.5,7218.98
+2023-08-11,Sales,Travel,1376.36,8048.21
+2023-02-18,Operations,Logistics,1144.75,4395.42
+2023-04-15,Sales,Client Meetings,1020.12,5540.97
+2023-09-15,HR,Employee Welfare,559.41,712.33
+2024-02-04,IT,Cloud Services,1847.94,5484.05
+2024-02-28,Sales,Client Meetings,1060.22,5614.51
+2023-11-11,Operations,Logistics,1317.0,6104.6
+2023-08-01,HR,Recruitment,581.42,771.38
+2023-04-23,Marketing,Branding,1079.87,3523.02
+2023-09-25,Marketing,Branding,1434.71,5385.99
+2024-02-01,HR,Recruitment,710.98,710.39
+2023-08-24,Finance,Consulting,1222.15,1611.0
+2023-08-23,Finance,Consulting,1183.61,1835.64
+2023-08-01,Sales,Travel,1009.12,5729.73
+2023-04-05,Marketing,Branding,1438.02,4284.01
+2023-12-19,Sales,Travel,1597.79,8029.01
+2023-01-23,Finance,Compliance,876.08,1755.65
+2023-05-16,Sales,Commissions,1114.57,5444.32
+2023-01-03,Operations,Logistics,2090.64,12184.03
+2024-02-09,Marketing,Branding,902.15,3084.94
+2023-03-07,Marketing,Campaigns,1692.65,4637.34
+2023-03-31,IT,Software,1449.74,4363.65
+2023-01-14,Sales,Travel,1170.95,6731.37
+2023-08-11,IT,Software,1922.39,4245.41
+2023-07-05,Marketing,Advertising,1594.68,4406.03
+2023-10-20,IT,Hardware,1584.26,4348.09
+2024-02-09,Finance,Compliance,1233.15,1592.48
+2023-03-12,Finance,Auditing,638.86,1136.82
+2023-08-04,Finance,Compliance,584.68,802.45
+2023-01-24,HR,Employee Welfare,625.97,830.69
+2023-06-08,HR,Employee Welfare,685.14,586.83
+2023-06-01,Marketing,Advertising,1002.55,2708.52
+2023-04-27,Finance,Consulting,1096.47,2315.42
+2023-07-02,Marketing,Advertising,1189.4,3002.7
+2023-09-08,Sales,Travel,908.24,5362.33
+2024-02-05,Marketing,Advertising,1396.62,4535.64
+2024-02-03,Sales,Commissions,1334.89,6313.64
+2023-05-18,Finance,Compliance,1075.95,1744.4
+2023-04-23,IT,Cloud Services,983.74,2585.97
+2023-02-20,Finance,Auditing,1107.2,2519.92
+2023-10-29,HR,Employee Welfare,699.55,701.22
+2024-02-09,IT,Software,974.92,2376.16
+2023-03-31,IT,Hardware,447.67,837.54
+2023-11-22,HR,Employee Welfare,943.54,831.49
+2023-01-31,Finance,Auditing,885.73,1998.58
+2023-06-12,Operations,Logistics,1259.84,4906.02
+2023-12-02,Finance,Consulting,776.89,1290.33
+2023-03-25,HR,Recruitment,578.99,744.68
+2023-01-21,Marketing,Advertising,1328.66,4063.52
+2023-06-09,Operations,Maintenance,1973.68,9754.41
+2023-07-18,Sales,Commissions,1084.61,5076.36
+2023-08-06,HR,Training,799.04,781.19
+2024-01-06,Operations,Maintenance,1144.05,6606.2
+2023-11-23,Sales,Travel,989.52,5493.11
+2023-06-01,Operations,Logistics,2345.55,8115.32
+2023-06-26,HR,Training,906.42,1116.12
+2023-07-17,Finance,Consulting,1052.45,2288.74
+2023-02-26,HR,Recruitment,734.04,970.18
+2023-05-05,HR,Employee Welfare,519.33,716.41
+2023-05-18,Sales,Commissions,1574.19,10128.64
+2023-02-18,Marketing,Campaigns,1352.34,3330.07
+2023-08-02,IT,Hardware,1935.73,3439.63
+2023-08-02,IT,Cloud Services,1211.86,2414.55
+2023-10-11,Finance,Compliance,1021.52,2138.83
+2023-09-05,HR,Recruitment,773.13,907.68
+2023-06-16,Sales,Travel,1535.5,8399.72
+2023-06-27,Operations,Maintenance,1473.68,5013.76
+2023-01-08,IT,Cloud Services,1302.27,2839.86
+2023-06-13,Sales,Travel,1017.24,4403.95
+2023-09-25,Operations,Maintenance,516.83,1859.72
+2023-09-16,Marketing,Advertising,1687.79,6270.04
+2023-01-08,Marketing,Branding,1221.74,4531.66
+2023-04-11,Sales,Commissions,1048.94,5056.89
+2023-01-16,Finance,Consulting,1006.05,2341.58
+2023-01-21,IT,Cloud Services,2029.58,5759.51
+2023-05-11,HR,Training,731.65,892.41
+2023-06-03,Operations,Supplies,1344.85,4524.6
+2024-01-07,IT,Cloud Services,1626.93,5087.92
+2023-03-01,Finance,Compliance,926.15,1481.37
+2023-08-01,Marketing,Branding,1278.2,3269.35
+2023-03-17,Finance,Compliance,1326.49,2151.6
+2023-02-03,HR,Recruitment,566.94,618.26
+2023-03-16,HR,Training,940.17,1230.52
+2023-09-28,Finance,Auditing,974.24,1494.78
+2023-09-29,Operations,Logistics,2177.14,7483.1
+2023-05-04,Marketing,Campaigns,1427.76,5547.05
+2024-02-13,Marketing,Branding,1247.03,3102.56
+2023-05-22,IT,Cloud Services,1311.32,4072.19
+2024-01-28,Operations,Maintenance,2268.33,11974.09
+2023-09-08,IT,Cloud Services,1653.68,2894.41
+2023-12-20,Marketing,Campaigns,1252.91,3639.34
+2023-02-04,Finance,Consulting,1035.21,1765.84
+2023-03-25,Finance,Compliance,1275.15,1631.48
+2023-10-11,Finance,Consulting,1135.22,1452.45
+2023-03-14,Finance,Compliance,1221.19,1940.63
+2024-02-28,Operations,Maintenance,1819.7,7025.79
+2024-01-11,Operations,Logistics,2432.58,9526.79
+2023-03-09,Finance,Compliance,1163.9,2569.22
+2023-05-05,HR,Recruitment,921.29,1167.38
+2023-03-03,Operations,Maintenance,1899.65,10059.33
+2023-09-24,Finance,Compliance,1563.22,3650.24
+2023-10-03,HR,Recruitment,544.37,543.59
+2023-07-20,Sales,Travel,1177.19,7332.55
+2024-02-28,Sales,Commissions,1357.21,6040.71
+2023-02-16,Sales,Client Meetings,1950.53,7631.59
+2023-01-21,Marketing,Branding,1217.01,3938.66
+2023-06-06,Sales,Travel,1063.1,5760.75
+2023-12-13,Sales,Client Meetings,905.33,5188.27
+2024-02-26,Operations,Maintenance,1278.8,4273.13
+2023-08-06,Operations,Supplies,1483.5,8307.52
+2023-04-03,Marketing,Branding,597.42,1763.18
+2023-11-08,Marketing,Branding,831.76,2631.32
+2023-02-18,IT,Hardware,1785.02,3144.31
+2023-10-22,Finance,Compliance,878.76,1868.94
+2023-04-16,Operations,Supplies,1989.77,7844.5
+2023-02-10,Finance,Auditing,805.21,1726.1
+2023-02-28,IT,Cloud Services,1427.13,3583.68
+2023-05-27,Operations,Maintenance,2458.83,10736.75
+2023-01-01,Finance,Auditing,984.83,1655.57
+2023-08-28,Marketing,Advertising,1590.67,4190.01
+2023-09-07,HR,Employee Welfare,921.89,1253.22
+2023-11-20,Operations,Maintenance,1509.59,6319.68
+2023-05-27,Sales,Client Meetings,1334.6,7058.66
+2023-10-12,Sales,Travel,1315.98,7285.27
+2023-11-27,HR,Employee Welfare,638.62,811.72
+2023-06-04,Finance,Consulting,924.69,1905.09
+2024-01-22,IT,Hardware,1381.0,3522.85
+2023-08-23,HR,Recruitment,719.49,856.14
+2023-12-23,IT,Cloud Services,2212.85,4280.77
+2023-10-21,Operations,Maintenance,2194.04,11920.54
+2023-05-26,Finance,Compliance,783.46,1328.91
+2023-01-30,IT,Cloud Services,1919.26,4643.89
+2023-07-14,HR,Employee Welfare,688.58,1003.56
+2024-02-12,Operations,Maintenance,1634.05,6799.78
+2023-01-07,Sales,Travel,1065.86,4186.48
+2023-07-21,Operations,Logistics,1602.31,7841.24
+2023-05-06,Sales,Commissions,1292.25,6833.38
+2023-06-25,Operations,Supplies,1711.32,6397.43
+2023-11-17,Sales,Client Meetings,1515.7,5783.58
+2023-02-14,Operations,Logistics,1678.31,7027.7
+2023-12-29,Marketing,Branding,1472.73,4121.25
+2023-05-02,HR,Employee Welfare,366.04,338.08
+2023-02-04,HR,Recruitment,607.5,898.89
+2023-10-05,Sales,Client Meetings,717.6,3677.13
+2023-11-01,IT,Software,942.65,2402.23
+2024-01-22,IT,Hardware,1746.18,3847.71
+2023-09-07,IT,Cloud Services,1315.96,2416.72
+2023-04-02,Finance,Compliance,505.18,954.59
+2024-02-01,IT,Cloud Services,1780.47,4788.3
+2023-12-04,Marketing,Campaigns,1570.11,5059.1
+2023-10-02,Operations,Supplies,2022.96,7471.9
+2023-05-27,IT,Software,2491.63,4855.08
+2023-12-20,Marketing,Advertising,832.34,2829.85
+2023-07-03,IT,Cloud Services,1364.34,2951.95
+2023-01-12,Finance,Consulting,1070.03,2468.75
+2023-11-04,Marketing,Campaigns,1030.21,3764.79
+2023-03-16,HR,Training,671.48,662.29
+2023-06-28,Marketing,Campaigns,1259.39,4672.36
+2023-04-02,Marketing,Branding,1558.13,5592.97
+2023-12-18,Sales,Commissions,1506.69,6359.97
+2023-11-21,Finance,Compliance,948.89,1718.69
+2023-06-20,Finance,Auditing,1489.27,3279.08
+2023-11-16,HR,Training,626.43,661.24
+2023-10-13,Sales,Client Meetings,1520.83,9691.24
+2024-01-05,Marketing,Campaigns,1044.0,3464.28
+2024-02-03,Operations,Maintenance,2170.53,7674.33
+2023-05-07,IT,Software,960.16,2954.07
+2023-10-17,Marketing,Branding,1259.15,2820.21
+2023-12-24,Sales,Client Meetings,912.18,4030.4
+2024-02-28,Marketing,Branding,702.13,1617.2
+2024-01-15,HR,Training,702.22,947.36
+2023-04-21,Sales,Client Meetings,1119.6,4627.69
+2024-01-27,HR,Employee Welfare,548.4,576.16
+2023-02-22,Finance,Compliance,930.4,2018.61
+2023-06-07,Operations,Logistics,1930.57,11184.26
+2023-08-02,IT,Cloud Services,2010.25,4084.35
+2023-01-10,Finance,Consulting,672.79,1444.59
+2023-02-22,Finance,Consulting,1201.78,2557.72
+2023-07-10,Finance,Consulting,756.61,1051.35
+2024-02-19,Marketing,Campaigns,1101.51,2876.81
+2023-05-07,HR,Training,926.18,814.23
+2023-04-06,Sales,Travel,984.03,5196.12
+2023-03-29,Operations,Maintenance,1673.07,9061.73
+2023-06-06,Operations,Supplies,2010.46,11386.02
+2023-04-17,Operations,Logistics,1305.36,5064.89
+2024-02-03,Marketing,Branding,1675.81,6363.66
+2023-07-17,Marketing,Advertising,1112.09,3090.7
+2023-08-06,Sales,Commissions,1244.06,6461.53
+2023-08-05,Sales,Commissions,996.7,5593.03
+2023-01-13,HR,Employee Welfare,753.71,732.32
+2023-09-30,Sales,Commissions,928.55,5133.32
+2023-07-30,Operations,Supplies,1589.44,7771.11
+2023-04-11,HR,Recruitment,376.49,451.4
+2023-09-13,Sales,Travel,876.1,4035.42
+2024-01-15,Sales,Travel,1148.72,6980.6
+2024-01-21,IT,Hardware,688.23,1423.26
+2023-11-06,Operations,Supplies,2224.43,12293.12
+2023-10-19,Operations,Logistics,1947.04,10015.97
+2023-05-29,Sales,Client Meetings,1118.71,6205.03
+2023-08-23,Finance,Consulting,797.95,1322.37
+2023-04-28,Operations,Logistics,1730.97,9107.37
+2023-12-03,IT,Cloud Services,928.01,1797.13
+2024-02-13,HR,Employee Welfare,477.7,654.48
+2023-01-29,Finance,Auditing,936.28,1648.99
+2023-07-07,Sales,Client Meetings,1296.05,6082.31
+2023-04-14,Operations,Maintenance,1964.74,6886.62
+2023-06-30,Sales,Commissions,1376.14,5131.83
+2023-08-12,Finance,Auditing,911.49,1437.21
+2023-01-07,Operations,Maintenance,1427.67,5838.95
+2023-08-16,Finance,Compliance,1147.76,2496.17
+2023-09-21,Operations,Maintenance,2496.36,13142.4
+2023-07-14,Operations,Logistics,999.62,5065.46
+2023-08-14,IT,Hardware,1189.31,2944.88
+2023-04-14,Sales,Commissions,1414.32,8950.04
+2023-11-27,IT,Hardware,2164.8,6914.69
+2023-07-18,Sales,Client Meetings,799.12,3134.47
+2024-01-29,HR,Recruitment,563.94,601.67
+2023-03-09,Marketing,Campaigns,1340.46,3751.55
+2023-11-17,Sales,Commissions,1276.84,5791.19
+2023-02-16,Sales,Client Meetings,1089.96,4013.13
+2023-10-09,Finance,Consulting,541.07,767.83
+2024-02-26,IT,Software,1091.59,2777.55
+2023-10-04,IT,Hardware,1441.57,4603.59
+2023-08-11,Finance,Consulting,673.11,880.03
+2023-04-03,Finance,Consulting,1047.92,1865.12
+2023-11-27,IT,Cloud Services,1185.49,3485.01
+2023-06-05,Marketing,Campaigns,1467.61,4823.15
+2023-07-06,Operations,Maintenance,587.27,3405.65
+2023-12-23,Operations,Maintenance,1646.26,7128.14
+2023-06-03,Marketing,Campaigns,1396.57,2968.47
+2023-10-12,Sales,Commissions,973.59,6059.32
+2024-02-22,HR,Recruitment,671.11,929.67
+2023-01-08,IT,Hardware,1714.53,4988.67
+2023-03-22,Sales,Commissions,1096.4,4372.56
+2023-04-03,HR,Training,409.06,490.54
+2023-09-09,Operations,Logistics,1145.66,4159.1
+2023-04-11,Marketing,Branding,1534.84,3902.26
+2023-11-23,IT,Cloud Services,2810.95,6486.52
+2023-04-04,Sales,Travel,739.84,4627.91
+2023-10-01,Operations,Maintenance,888.94,5182.17
+2023-04-01,IT,Software,1877.82,4456.82
+2024-01-24,Operations,Supplies,1869.65,6071.23
+2023-12-20,Operations,Supplies,1940.64,9673.65
+2023-11-08,Operations,Logistics,2368.14,11168.74
+2024-01-06,Marketing,Branding,1157.63,3019.66
+2023-05-12,Sales,Commissions,1111.51,6635.12
+2023-08-30,Sales,Commissions,1435.48,5905.63
+2023-02-15,IT,Software,1779.79,3667.46
+2023-11-20,Operations,Maintenance,989.57,3905.98
+2023-10-10,Marketing,Advertising,1032.22,3720.62
+2023-01-24,IT,Hardware,1466.54,3342.1
+2023-06-30,Sales,Commissions,313.56,1363.19
+2023-12-17,IT,Software,1967.93,3821.33
+2023-05-18,Finance,Auditing,831.07,1227.17
+2023-11-13,Finance,Auditing,1008.54,1747.27
+2023-08-27,Marketing,Branding,1559.79,4443.38
+2023-11-10,IT,Cloud Services,1069.2,2356.95
+2023-07-25,Finance,Auditing,1215.9,1696.65
+2024-01-09,Marketing,Campaigns,1526.55,4320.67
+2023-09-29,Finance,Auditing,707.08,950.84
+2023-02-01,HR,Training,690.34,663.05
+2023-08-02,Finance,Auditing,1193.82,1846.3
+2023-06-02,Sales,Commissions,759.69,2955.08
+2023-02-20,IT,Hardware,1767.4,4071.95
+2023-03-29,Operations,Maintenance,2066.72,7397.57
+2023-06-16,Marketing,Branding,1410.02,5119.58
+2024-02-22,Operations,Logistics,1874.06,9987.04
+2023-11-04,IT,Software,1012.83,2011.47
+2023-02-18,Operations,Maintenance,1157.41,5917.91
+2023-09-28,IT,Cloud Services,794.83,1995.04
+2024-01-04,Sales,Client Meetings,1310.51,4685.83
+2024-01-23,Sales,Commissions,1149.08,5948.73
+2024-01-25,IT,Cloud Services,1670.55,4292.72
+2023-12-02,Operations,Maintenance,925.69,5071.96
+2023-05-27,IT,Hardware,1254.4,2941.34
+2024-01-11,Marketing,Campaigns,960.95,3430.16
+2023-11-24,Operations,Logistics,1244.96,4763.55
+2023-05-06,Marketing,Branding,1356.58,3802.81
+2023-05-20,IT,Cloud Services,1260.09,3379.48
+2023-04-28,Operations,Logistics,1404.47,5361.23
+2023-02-19,Operations,Supplies,2305.72,9957.18
+2023-02-16,Marketing,Branding,1189.25,3313.97
+2023-03-25,Operations,Logistics,1598.62,7933.92
+2023-09-05,Finance,Compliance,1380.08,3215.03
+2023-07-21,HR,Employee Welfare,584.2,875.49
+2023-01-06,HR,Training,445.28,549.66
+2023-06-18,Sales,Client Meetings,1189.26,6795.04
+2023-03-12,HR,Recruitment,682.71,703.38
+2023-12-11,HR,Training,426.02,584.89
+2023-10-22,HR,Training,530.43,511.29
+2023-02-10,Finance,Compliance,1108.92,1507.5
+2024-02-18,Sales,Commissions,1603.75,8700.19
+2023-05-14,Finance,Compliance,1311.94,2008.53
+2023-08-21,HR,Recruitment,803.13,978.65
+2024-02-17,Marketing,Branding,1845.98,4454.98
+2023-11-11,Marketing,Branding,2051.78,7028.9
+2023-09-05,IT,Cloud Services,1133.41,2982.44
+2024-01-04,HR,Training,522.57,584.05
+2023-06-13,Operations,Logistics,2373.08,13495.84
+2023-10-15,HR,Recruitment,602.44,599.16
+2023-11-26,Finance,Auditing,1105.11,1402.37
+2023-05-07,Finance,Consulting,1056.33,2251.84
+2024-01-14,Sales,Travel,1058.89,6004.26
+2024-01-12,HR,Employee Welfare,958.26,1267.67
+2023-06-17,HR,Recruitment,896.91,1175.74
+2024-01-01,IT,Cloud Services,1472.2,3174.38
+2023-03-02,HR,Employee Welfare,626.31,717.65
+2023-04-04,Finance,Consulting,1398.9,3200.14
+2023-02-07,HR,Training,939.03,1047.93
+2024-01-22,Sales,Commissions,1434.05,7672.67
+2024-01-11,Operations,Maintenance,1378.03,8015.55
+2024-01-25,Marketing,Branding,1561.11,5525.54
+2023-07-01,Operations,Logistics,1579.45,8642.01
+2023-12-29,HR,Employee Welfare,1023.56,1329.94
+2023-06-17,Finance,Consulting,812.35,1411.82
+2023-05-19,Sales,Commissions,1006.38,5330.32
+2023-09-13,IT,Hardware,1822.35,4303.38
+2024-02-26,Marketing,Branding,1659.64,5442.48
+2023-02-07,Operations,Supplies,1247.29,4305.73
+2023-10-30,IT,Software,1821.02,5058.26
+2023-05-09,Marketing,Advertising,1652.6,4392.03
+2023-10-04,Sales,Commissions,2026.82,11608.79
+2023-08-25,HR,Recruitment,874.11,927.97
+2023-10-22,IT,Hardware,1532.21,3214.08
+2023-11-13,Operations,Logistics,741.96,3123.92
+2023-04-28,Marketing,Advertising,866.44,3058.6
+2024-02-18,Operations,Maintenance,1672.64,7252.34
+2023-05-21,Finance,Auditing,1118.41,2281.2
+2023-04-22,Sales,Commissions,896.47,3453.8
+2023-05-30,Operations,Maintenance,1713.38,7901.58
+2023-05-06,Finance,Auditing,1436.16,2066.65
+2023-04-25,HR,Employee Welfare,548.4,548.46
+2023-01-28,Operations,Supplies,1142.29,4557.4
+2024-02-16,Finance,Compliance,815.75,1531.71
+2023-05-17,Marketing,Advertising,1100.5,3134.67
+2023-06-24,Finance,Auditing,1467.74,3043.92
+2023-12-20,IT,Hardware,1646.11,3897.87
+2023-07-24,Finance,Auditing,1137.22,2288.49
+2024-02-17,IT,Software,2332.2,5617.44
+2023-11-01,HR,Recruitment,587.86,781.15
+2023-04-13,HR,Recruitment,452.59,516.81
+2023-04-27,Operations,Supplies,2758.66,10342.59
+2023-11-06,HR,Recruitment,481.34,655.04
+2023-12-30,Operations,Logistics,1817.27,7361.38
+2023-07-25,Operations,Maintenance,1807.64,8185.95
+2023-05-19,Marketing,Branding,1195.0,2672.33
+2023-08-20,Finance,Auditing,367.57,469.3
+2023-12-26,HR,Training,443.64,681.88
+2023-02-18,Sales,Travel,1141.23,4248.03
+2023-08-09,HR,Recruitment,617.54,767.3
+2023-12-05,IT,Cloud Services,2004.82,3718.95
+2023-03-01,Finance,Compliance,778.73,1589.03
+2023-04-17,HR,Employee Welfare,909.51,1372.53
+2024-01-28,Finance,Compliance,1078.93,1365.65
+2023-11-13,Sales,Client Meetings,1255.81,4785.93
+2023-11-14,Operations,Logistics,2248.58,11958.2
+2023-12-21,HR,Recruitment,735.77,973.6
+2024-01-18,Sales,Travel,1626.93,10040.14
+2024-02-05,IT,Hardware,1087.07,2323.45
+2023-09-02,Marketing,Advertising,1594.71,5164.15
+2023-09-26,HR,Training,718.43,972.18
+2023-04-04,Marketing,Advertising,1080.64,3958.97
+2023-07-26,HR,Employee Welfare,552.1,685.55
+2023-10-06,HR,Training,639.04,840.24
+2023-10-21,Operations,Supplies,1215.94,5580.89
+2023-06-22,Marketing,Branding,1062.33,3810.21
+2023-04-20,IT,Hardware,1775.25,3689.09
+2023-07-26,Sales,Commissions,1414.05,8249.68
+2023-12-23,Finance,Consulting,691.87,1430.55
+2024-01-16,Operations,Logistics,958.35,5293.74
+2023-01-05,Marketing,Campaigns,1246.87,4032.47
+2024-01-01,Finance,Consulting,911.13,2021.94
+2023-04-14,IT,Cloud Services,2032.7,5590.23
+2024-01-16,HR,Training,790.65,702.43
+2023-10-14,Marketing,Campaigns,1529.98,5419.85
+2023-12-17,IT,Hardware,1495.06,2706.85
+2024-01-04,IT,Software,1428.55,4559.56
+2024-02-18,Marketing,Campaigns,1234.69,3287.99
+2023-03-27,IT,Cloud Services,1912.27,3387.72
+2023-07-02,Finance,Consulting,742.07,1605.9
+2023-12-21,Marketing,Branding,1704.45,6458.42
+2023-03-09,IT,Software,880.36,2848.87
+2023-03-15,Marketing,Campaigns,841.65,1977.2
+2023-07-02,Operations,Maintenance,1535.66,7401.94
+2023-02-20,Marketing,Advertising,1652.76,4788.89
+2024-02-13,HR,Training,770.92,927.32
+2024-02-06,Marketing,Advertising,1628.41,4482.0
+2023-02-28,Finance,Consulting,870.15,1751.53
+2024-02-10,Operations,Supplies,1730.6,6181.29
+2023-08-02,Sales,Travel,1330.84,6972.51
+2023-05-22,Operations,Logistics,1300.08,4307.98
+2023-09-25,HR,Recruitment,925.69,1080.75
+2023-06-15,Sales,Client Meetings,1415.74,7231.34
+2023-08-18,HR,Training,702.43,915.02
+2023-03-16,Finance,Consulting,1242.26,2360.62
+2024-02-18,Marketing,Branding,1206.72,4523.03
+2023-05-24,Sales,Commissions,1218.46,6789.3
+2023-06-04,Marketing,Campaigns,1480.59,5074.53
+2023-06-28,Operations,Maintenance,1667.28,5387.09
+2023-09-21,HR,Recruitment,714.78,1084.57
+2024-01-01,IT,Hardware,1528.04,3442.55
+2023-10-25,IT,Cloud Services,2113.81,6673.19
+2023-01-11,Marketing,Branding,998.06,3514.11
+2023-12-24,Sales,Client Meetings,1115.11,7055.45
+2023-03-25,Sales,Commissions,714.99,4589.66
+2023-02-25,Finance,Auditing,984.56,1405.97
+2023-07-11,Marketing,Branding,1493.15,3940.25
+2023-05-05,Finance,Consulting,807.5,1281.24
+2023-10-09,Sales,Travel,788.63,4674.28
+2024-01-10,HR,Training,661.43,892.14
+2023-07-11,Finance,Consulting,787.89,1486.88
+2023-08-11,Finance,Compliance,959.82,1527.05
+2023-04-16,Operations,Maintenance,2098.27,8206.71
+2023-01-18,HR,Recruitment,576.67,761.43
+2023-04-16,Operations,Maintenance,1211.68,4843.63
+2023-11-29,IT,Software,1506.21,4311.46
+2023-07-30,Sales,Client Meetings,1063.98,5824.51
+2023-10-22,Operations,Maintenance,1539.83,6737.94
+2024-02-01,Operations,Supplies,1767.57,9814.74
+2023-07-07,Operations,Logistics,2387.13,10675.22
+2023-03-13,Finance,Compliance,1018.57,1692.81
+2023-05-11,Marketing,Branding,1410.86,3427.14
+2023-04-06,HR,Training,630.04,949.81
+2024-01-29,Finance,Auditing,826.75,1369.75
+2023-11-11,Marketing,Advertising,1600.25,5794.85
+2023-03-25,IT,Hardware,1550.78,3294.63
+2023-02-14,Finance,Auditing,582.89,1282.55
+2024-02-24,HR,Recruitment,892.34,1044.03
+2024-02-12,IT,Software,1758.33,4359.25
+2023-07-06,HR,Employee Welfare,557.3,704.85
+2023-06-05,IT,Software,1225.17,3541.79
+2023-12-25,HR,Training,989.87,1497.99
+2023-08-26,HR,Recruitment,433.17,621.96
+2023-04-26,IT,Cloud Services,1552.97,4278.51
+2023-12-30,Sales,Client Meetings,545.25,2728.34
+2023-07-01,Sales,Client Meetings,558.8,3626.16
+2023-11-27,Sales,Commissions,1669.7,8093.25
+2024-01-27,Operations,Maintenance,2304.96,9009.7
+2023-04-17,Finance,Auditing,951.93,2023.38
+2023-09-30,Finance,Compliance,866.17,1288.55
+2023-08-01,HR,Recruitment,726.41,906.1
+2023-08-21,Finance,Consulting,1024.52,1603.8
+2023-12-10,Marketing,Campaigns,1765.29,3802.77
+2023-06-05,Marketing,Branding,1501.8,4768.41
+2023-07-03,Finance,Compliance,1048.96,1681.44
+2023-10-26,HR,Training,518.46,562.34
+2023-10-15,IT,Hardware,1858.24,4765.51
+2023-09-09,Sales,Commissions,1572.07,7105.64
+2023-07-29,Marketing,Advertising,1232.08,4786.7
+2024-02-15,Operations,Maintenance,1088.17,3699.1
+2024-01-10,Sales,Commissions,1103.29,7065.74
+2023-04-28,Operations,Maintenance,979.57,4836.3
+2023-07-30,HR,Training,668.31,996.55
+2023-06-11,IT,Cloud Services,1144.16,3471.6
+2023-05-12,HR,Employee Welfare,957.89,1021.11
+2024-01-13,Operations,Supplies,1457.39,6966.67
+2023-04-26,Sales,Travel,1022.95,3948.24
+2023-05-23,Finance,Auditing,544.85,1245.47
+2023-10-29,Finance,Compliance,1067.51,2073.99
+2023-04-22,Operations,Supplies,2046.4,7650.17
+2023-01-18,Sales,Commissions,1197.51,4571.57
+2023-02-09,Marketing,Branding,1965.47,5540.93
+2023-07-19,Operations,Logistics,1758.24,9462.32
+2023-12-24,IT,Software,1225.67,2539.65
+2023-08-28,Operations,Maintenance,1563.18,8230.87
+2023-11-28,Sales,Commissions,1290.14,7894.8
+2024-01-16,IT,Cloud Services,2280.29,6790.95
+2023-09-04,HR,Training,348.7,321.96
+2023-10-05,Operations,Logistics,1308.17,4920.83
+2024-02-09,Operations,Logistics,1839.99,9498.0
+2023-04-09,Finance,Consulting,800.5,1311.93
+2023-05-21,Finance,Compliance,1020.18,1378.73
+2023-09-19,Operations,Supplies,1403.67,6565.47
+2023-10-10,Finance,Compliance,1057.35,2224.69
+2023-03-01,IT,Cloud Services,1094.57,2110.3
+2023-01-26,Finance,Consulting,1084.02,2462.97
+2023-07-17,HR,Training,992.86,1301.64
+2023-01-13,HR,Training,756.45,757.41
+2024-02-03,Sales,Commissions,1105.04,5899.16
+2024-02-07,Marketing,Campaigns,1137.82,2863.52
+2023-02-13,Marketing,Branding,1408.07,5021.76
+2023-03-06,IT,Software,985.62,2381.43
+2023-11-10,Sales,Travel,959.75,4907.52
+2023-07-06,IT,Cloud Services,1049.19,1881.97
+2023-12-12,Finance,Auditing,901.08,1299.05
+2023-10-07,IT,Hardware,932.07,2985.44
+2023-02-14,Operations,Maintenance,1800.66,9738.97
+2023-10-13,Sales,Commissions,724.05,4168.51
+2023-07-16,HR,Training,500.66,702.07
+2023-12-16,Sales,Client Meetings,1079.58,5528.39
+2023-04-18,HR,Recruitment,712.34,792.77
+2023-04-06,Finance,Consulting,985.85,1534.32
+2023-04-22,HR,Training,869.83,1284.51
+2023-10-24,Marketing,Branding,1301.85,3228.05
+2023-10-18,Finance,Consulting,1104.9,2521.94
+2023-09-08,Sales,Client Meetings,960.49,5609.81
+2023-09-27,Operations,Maintenance,2023.15,10131.37
+2023-02-16,Operations,Maintenance,1127.86,5065.91
+2024-02-16,Finance,Auditing,1143.1,1601.41
+2024-02-29,Operations,Supplies,1316.47,4333.11
+2023-09-23,Marketing,Branding,1258.42,3172.3
+2023-03-05,Marketing,Advertising,1208.78,3142.7
+2023-02-23,Operations,Supplies,1455.3,5423.89
+2023-12-12,Operations,Maintenance,1517.18,8657.4
+2023-08-27,Operations,Maintenance,1632.7,5320.47
+2023-11-11,Sales,Travel,1131.59,5778.0
+2024-01-15,Finance,Compliance,1004.03,1727.15
+2024-01-11,Finance,Compliance,852.3,1312.65
+2023-07-27,IT,Hardware,1745.64,3560.89
+2023-05-31,Finance,Auditing,639.54,951.64
+2023-06-29,HR,Employee Welfare,809.56,967.12
+2023-10-02,IT,Software,1110.55,2303.69
+2023-01-27,IT,Software,888.27,2768.04
+2024-02-10,IT,Software,1197.61,2321.39
+2023-12-22,HR,Recruitment,442.4,557.91
+2024-01-09,Marketing,Campaigns,1125.51,2889.97
+2024-02-24,Finance,Compliance,1186.22,1651.08
+2023-12-01,Marketing,Campaigns,1620.81,5813.71
+2023-12-04,Operations,Supplies,1808.55,5918.09
+2023-10-27,Finance,Compliance,1350.36,1819.91
+2023-04-16,HR,Recruitment,476.39,573.25
+2023-06-12,Sales,Commissions,1031.53,5398.44
+2023-12-05,IT,Cloud Services,1112.0,3589.28
+2023-11-12,HR,Employee Welfare,410.83,541.91
+2023-09-02,Finance,Compliance,530.0,913.71
+2024-02-14,Operations,Maintenance,2278.99,10400.69
+2023-07-28,Sales,Commissions,1252.83,7729.65
+2023-07-18,Sales,Travel,1510.02,6431.29
+2024-02-14,Sales,Commissions,1352.56,5901.89
+2023-04-06,HR,Employee Welfare,498.96,500.41
+2023-10-23,Sales,Client Meetings,1066.34,4768.1
+2023-08-30,Operations,Supplies,1784.9,5839.27
+2023-06-09,Operations,Supplies,1255.05,5574.98
+2023-12-18,HR,Recruitment,613.87,872.23
+2023-03-01,Sales,Commissions,1160.08,6766.02
+2023-03-19,Marketing,Branding,1669.15,4700.64
+2023-06-05,Sales,Travel,800.65,3200.75
+2023-08-04,IT,Hardware,1956.12,4423.64
+2023-02-05,HR,Training,694.52,1079.18
+2023-06-13,Finance,Consulting,601.96,1157.97
+2023-05-31,Finance,Compliance,1218.54,1536.83
+2023-08-31,Marketing,Campaigns,1258.95,3988.63
+2024-01-31,Finance,Consulting,1135.9,1828.14
+2023-10-15,IT,Cloud Services,761.25,2261.03
+2023-11-06,Operations,Logistics,1961.97,11045.23
+2023-04-14,HR,Recruitment,630.72,660.71
+2023-02-12,Finance,Compliance,781.76,985.04
+2023-07-09,Marketing,Advertising,949.28,2916.69
+2023-07-31,IT,Cloud Services,1566.76,4071.41
+2023-10-05,Operations,Logistics,1707.97,8452.63
+2023-03-30,IT,Cloud Services,1184.36,2765.3
+2023-02-23,Operations,Maintenance,1639.37,9030.91
+2023-07-12,Marketing,Branding,1442.62,3860.52
+2023-12-06,IT,Cloud Services,1454.59,4033.99
+2023-06-10,IT,Cloud Services,747.46,2017.09
+2023-04-19,Marketing,Advertising,1910.68,4895.43
+2023-10-02,Sales,Commissions,1371.67,7805.85
+2023-12-31,IT,Cloud Services,1327.67,4016.12
+2023-12-12,Marketing,Branding,753.96,1729.95
+2023-01-20,HR,Employee Welfare,853.64,1117.73
+2023-09-24,Marketing,Campaigns,2106.68,6842.48
+2024-01-25,Marketing,Campaigns,1332.53,3403.5
+2023-08-08,Finance,Auditing,852.68,1901.29
+2023-05-20,Marketing,Branding,1670.23,4585.66
+2023-02-15,IT,Software,1780.89,5073.02
+2023-04-26,Operations,Logistics,1985.92,9878.52
+2023-01-07,Marketing,Advertising,1670.14,4872.68
+2023-01-28,Marketing,Branding,1811.38,5694.09
+2024-02-13,Operations,Supplies,1770.66,5874.16
+2023-10-13,Marketing,Advertising,916.43,2748.15
+2024-02-18,Marketing,Branding,1340.65,5086.27
+2023-12-24,IT,Cloud Services,1615.53,3765.66
+2023-09-01,IT,Hardware,1488.61,3491.41
+2023-06-18,Operations,Supplies,1396.03,5077.93
+2024-01-16,Operations,Maintenance,1837.73,6340.67
+2024-02-22,Marketing,Advertising,1240.06,2689.15
+2023-08-06,Sales,Commissions,885.34,3669.53
+2023-09-10,Finance,Consulting,1053.14,1616.16
+2023-09-01,Sales,Client Meetings,1466.2,5480.44
+2024-02-17,Marketing,Branding,1243.39,2932.21
+2023-01-31,Marketing,Campaigns,1236.88,3923.66
+2023-06-07,Operations,Maintenance,2167.7,8671.94
+2023-10-19,HR,Training,719.52,1010.28
+2023-07-19,IT,Cloud Services,1709.84,5048.35
+2024-02-06,Marketing,Advertising,1062.16,3340.65
+2023-08-17,IT,Hardware,1416.57,4148.98
+2024-02-27,Finance,Compliance,1511.72,3508.88
+2023-04-27,IT,Cloud Services,1635.19,3940.46
+2024-01-08,Sales,Commissions,737.05,2837.17
+2024-02-26,HR,Employee Welfare,637.1,634.4
+2023-04-05,Operations,Maintenance,1101.86,5911.84
+2023-04-03,Sales,Commissions,648.66,2402.86
+2023-05-14,HR,Employee Welfare,843.99,992.2
+2024-02-02,Operations,Logistics,1884.27,6773.01
+2023-04-29,Sales,Commissions,1138.11,5616.57
+2023-07-16,HR,Recruitment,739.02,1027.14
+2023-09-08,Marketing,Branding,1475.71,4869.46
+2023-12-14,IT,Cloud Services,1354.61,2866.69
+2024-01-31,Marketing,Branding,1195.46,3366.45
+2023-05-02,IT,Software,608.84,1198.19
+2023-03-26,Sales,Commissions,1067.88,3820.27
+2023-11-29,IT,Cloud Services,1558.76,2993.3
+2024-02-29,Finance,Consulting,1255.88,2806.88
+2023-07-27,Operations,Logistics,849.45,4607.27
+2023-11-02,Operations,Logistics,1431.5,5165.86
+2024-02-24,Operations,Supplies,1993.75,8208.21
+2023-01-25,Marketing,Branding,1705.43,4019.01
+2023-11-15,IT,Cloud Services,1203.99,3317.79
+2023-06-09,Marketing,Campaigns,1367.36,4076.59
+2023-04-04,Sales,Travel,1320.96,6566.81
+2023-05-28,IT,Software,1521.36,3070.93
+2023-06-24,HR,Training,510.89,768.45
+2023-04-21,IT,Hardware,1579.3,3592.75
+2023-08-04,Marketing,Campaigns,1348.41,3800.89
+2024-01-10,Marketing,Campaigns,1350.4,4324.11
+2023-12-14,Finance,Compliance,1305.21,2675.78
+2023-01-28,Operations,Maintenance,1301.34,6924.77
+2023-04-08,IT,Hardware,1559.89,4256.03
+2023-05-06,Finance,Auditing,908.44,1654.43
+2023-06-22,Finance,Consulting,1099.61,1543.47
+2023-08-02,Sales,Commissions,925.05,5678.71
+2023-04-25,IT,Software,842.22,2319.32
+2024-02-11,Marketing,Campaigns,968.3,3060.05
+2024-02-09,IT,Cloud Services,1032.93,2538.54
+2023-03-29,Marketing,Advertising,1090.02,3745.4
+2023-12-13,Marketing,Branding,1134.93,2916.89
+2023-04-19,Operations,Logistics,1652.02,7043.37
+2023-06-26,IT,Hardware,1088.22,2121.77
+2023-04-27,IT,Hardware,1514.68,2789.13
+2023-10-24,Sales,Travel,1004.69,5012.12
+2023-02-07,Operations,Logistics,1260.99,4283.0
+2023-01-19,Marketing,Branding,1109.48,3579.43
+2023-12-10,Operations,Logistics,1713.73,7810.69
+2023-12-11,Finance,Auditing,1057.27,1693.07
+2024-02-11,IT,Cloud Services,1902.87,4556.44
+2024-02-22,Finance,Compliance,793.16,1154.58
+2023-12-11,HR,Training,471.5,584.52
+2023-02-17,Finance,Auditing,1480.09,2148.37
+2023-01-30,HR,Training,462.85,627.04
+2023-05-17,HR,Recruitment,889.49,935.16
+2023-04-09,Operations,Maintenance,2159.4,10052.0
+2023-04-21,IT,Cloud Services,1899.18,5258.07
+2023-04-19,IT,Hardware,1710.89,4842.22
+2023-04-09,Operations,Maintenance,1551.4,8670.32
+2023-06-13,HR,Recruitment,741.82,890.21
+2023-11-04,Sales,Travel,1394.79,7025.05
+2023-04-13,Finance,Compliance,802.28,1857.01
+2023-07-16,IT,Cloud Services,922.37,2673.77
+2023-10-03,Operations,Maintenance,1085.92,4574.54
+2023-12-25,Operations,Logistics,2164.48,10511.71
+2023-07-05,Finance,Compliance,1223.66,1736.38
+2023-08-02,Marketing,Branding,1678.29,4748.86
+2024-01-02,Marketing,Branding,859.93,3232.26
+2023-07-02,Operations,Maintenance,1842.31,6515.4
+2023-04-10,Marketing,Branding,1422.27,3951.1
+2023-08-20,Marketing,Advertising,1325.66,4722.4
+2023-02-11,HR,Employee Welfare,545.22,672.29
+2023-02-05,IT,Software,1617.21,3185.97
+2023-05-14,HR,Employee Welfare,734.52,977.96
+2023-01-26,Operations,Maintenance,2591.95,9869.22
+2023-10-11,Finance,Consulting,1002.21,2131.28
+2023-08-10,Finance,Auditing,1298.18,2958.64
+2023-02-28,Marketing,Branding,914.04,3241.05
+2023-07-15,IT,Software,1214.94,3265.1
+2023-08-25,Marketing,Branding,1392.64,3058.99
+2023-06-21,Marketing,Advertising,1730.57,4240.18
+2023-10-25,Marketing,Campaigns,1305.43,4031.21
+2024-01-18,HR,Employee Welfare,681.85,807.03
+2024-01-07,IT,Cloud Services,2177.45,6860.71
+2024-02-19,Marketing,Branding,1739.4,4097.31
+2023-12-04,Sales,Commissions,1475.07,6967.23
+2023-09-21,Finance,Consulting,1266.29,2546.27
+2023-12-27,Finance,Compliance,1363.15,1912.33
+2023-02-03,IT,Hardware,1466.78,3379.03
+2024-01-12,Sales,Client Meetings,1204.84,4837.19
+2023-07-11,HR,Training,581.53,701.09
+2024-01-27,Finance,Consulting,989.77,1671.21
+2023-04-04,HR,Recruitment,846.06,963.59
+2023-09-02,IT,Software,1446.72,4306.06
+2023-09-30,IT,Hardware,1126.72,2439.7
+2024-02-27,HR,Recruitment,971.21,1040.18
+2023-05-28,Finance,Auditing,999.31,1260.91
+2023-06-14,Marketing,Advertising,1340.35,3307.5
+2024-02-26,IT,Hardware,1231.99,3510.31
+2023-11-23,Operations,Supplies,1883.87,10658.51
+2023-03-23,Operations,Logistics,1680.79,5625.8
+2023-10-11,Marketing,Advertising,986.05,2486.92
+2024-01-05,Sales,Client Meetings,1091.42,4441.67
+2023-01-18,Operations,Logistics,1509.07,6596.07
+2023-03-20,Operations,Logistics,2066.96,10825.9
+2023-10-13,Finance,Compliance,1142.18,2398.9
+2023-09-20,HR,Employee Welfare,569.13,787.27
+2023-07-12,Finance,Consulting,1251.41,2774.91
+2023-11-30,Operations,Supplies,1786.84,9771.6
+2023-07-03,Sales,Client Meetings,1002.55,5971.79
+2023-03-24,Sales,Commissions,938.58,4490.61
+2023-11-12,Operations,Maintenance,1350.12,5774.43
+2023-04-08,Finance,Auditing,481.1,1042.65
+2023-09-04,Finance,Consulting,978.48,2283.08
+2023-10-05,Finance,Consulting,1227.24,2497.88
+2023-10-18,Marketing,Advertising,1486.46,5157.43
+2023-06-28,Operations,Logistics,1331.36,5906.76
+2023-01-16,IT,Software,1531.9,3068.73
+2023-03-06,IT,Hardware,1502.96,4515.83
+2024-01-12,Marketing,Advertising,1224.8,4342.35
+2023-10-29,Sales,Travel,876.94,5575.17
+2023-01-16,Finance,Consulting,746.03,1068.82
+2023-05-20,Marketing,Branding,1162.53,4107.91
+2023-08-27,Operations,Logistics,1292.51,5980.45
+2023-10-06,Finance,Compliance,683.88,1563.94
+2023-12-01,IT,Cloud Services,827.59,2632.09
+2023-11-13,HR,Recruitment,759.55,913.48
+2023-12-02,HR,Recruitment,644.31,996.43
+2023-12-09,Finance,Auditing,1299.3,2525.73
+2023-06-18,Operations,Logistics,1051.64,5918.25
+2024-01-26,Marketing,Branding,1727.3,6177.82
+2023-06-29,IT,Hardware,1680.34,4542.75
+2024-02-09,HR,Employee Welfare,756.23,843.29
+2023-03-15,Operations,Logistics,2051.84,11824.55
+2023-02-10,HR,Employee Welfare,863.89,1052.89
+2023-10-11,Finance,Compliance,1418.48,2099.93
+2023-10-19,Finance,Compliance,868.83,1580.13
+2023-03-30,IT,Cloud Services,1685.12,4677.57
+2023-01-25,Finance,Compliance,1278.22,2452.39
+2023-06-15,Marketing,Advertising,1412.83,3481.02
+2023-11-14,Finance,Auditing,998.24,2133.55
+2023-09-30,Sales,Travel,1103.78,4398.66
+2023-07-02,Finance,Consulting,1079.88,1689.97
+2024-02-05,HR,Recruitment,942.27,924.11
+2023-01-14,Sales,Travel,790.21,4566.98
+2024-02-08,Sales,Client Meetings,1291.89,6781.65
+2023-09-04,Marketing,Advertising,1330.48,4575.55
+2023-08-05,Sales,Client Meetings,586.53,3269.46
+2023-10-25,Finance,Auditing,856.03,1590.37
+2023-03-17,Sales,Travel,320.86,1904.46
+2023-07-19,Marketing,Campaigns,1502.2,5301.39
+2023-09-20,IT,Hardware,1669.07,3770.15
+2023-01-25,Sales,Travel,1062.2,4998.3
+2023-12-14,HR,Recruitment,937.1,1204.95
+2023-03-31,Sales,Commissions,1253.32,6629.17
+2023-05-01,Operations,Supplies,2342.18,10429.77
+2023-04-18,Marketing,Advertising,1865.71,5513.5
+2023-02-13,Sales,Client Meetings,737.6,3766.86
+2024-02-16,Finance,Consulting,741.02,1276.83
+2023-03-28,HR,Training,642.24,651.55
+2023-10-03,Operations,Supplies,1840.5,9415.84
+2023-09-25,Marketing,Campaigns,1122.18,3772.26
+2023-08-26,Sales,Client Meetings,624.04,2312.25
+2023-01-18,Sales,Client Meetings,1418.74,6360.95
+2023-03-12,Marketing,Branding,784.8,2432.81
+2023-03-25,Marketing,Branding,1835.18,6726.62
+2023-01-11,Marketing,Advertising,1512.54,3922.65
+2023-03-10,Marketing,Branding,1476.06,4977.12
+2023-01-17,IT,Software,1062.17,2684.24
+2023-09-24,IT,Software,1695.21,4757.6
+2023-01-14,HR,Recruitment,764.78,1025.76
+2023-08-26,Finance,Compliance,979.02,1796.3
+2023-08-11,HR,Training,688.19,841.92
+2023-01-04,Sales,Commissions,1115.23,4487.43
+2023-12-04,HR,Training,761.04,1037.98
+2023-11-26,HR,Recruitment,716.84,907.54
+2023-05-20,IT,Cloud Services,1331.63,3308.66
+2023-05-04,HR,Employee Welfare,664.65,806.83
+2023-12-28,HR,Recruitment,579.68,669.01
+2023-08-30,Finance,Consulting,1126.72,1756.44
+2024-02-14,IT,Hardware,931.9,2661.24
+2023-02-13,Finance,Auditing,799.73,1280.59
+2023-02-20,HR,Employee Welfare,567.04,511.18
+2023-12-07,IT,Hardware,1563.37,3395.69
+2023-09-01,Operations,Maintenance,1958.96,10600.26
+2023-03-15,HR,Employee Welfare,798.93,961.55
+2023-11-27,Sales,Client Meetings,1201.15,7057.7
+2023-12-09,Operations,Supplies,1385.75,4806.52
+2023-08-17,Operations,Logistics,1493.06,4864.08
+2024-01-05,Marketing,Campaigns,1246.72,3395.0
+2023-01-30,HR,Training,868.61,959.03
+2023-06-26,HR,Employee Welfare,408.59,627.48
+2023-10-23,HR,Training,713.42,864.95
+2023-07-29,HR,Employee Welfare,836.02,976.52
+2023-11-17,Marketing,Branding,1063.54,2416.53
+2024-01-27,HR,Recruitment,826.12,796.19
+2023-10-12,IT,Hardware,894.04,1860.04
+2023-09-07,Marketing,Branding,1433.22,4949.16
+2023-09-15,HR,Employee Welfare,704.22,596.9
+2023-03-29,HR,Training,945.17,1029.3
+2023-01-05,Finance,Auditing,1240.5,1820.2
+2023-06-18,Sales,Travel,1097.54,4273.66
+2023-09-12,HR,Employee Welfare,793.95,1024.47
+2023-07-17,Sales,Travel,1495.48,7361.48
+2023-08-07,Marketing,Branding,792.96,2874.55
+2023-05-03,IT,Cloud Services,1377.85,2831.9
+2023-11-05,IT,Cloud Services,2129.5,4742.1
+2023-12-23,Sales,Client Meetings,609.1,2683.37
+2023-07-01,Operations,Logistics,2024.83,9774.25
+2024-01-01,Marketing,Advertising,1359.93,3313.45
+2023-02-11,HR,Recruitment,483.56,555.43
+2023-03-12,IT,Software,2032.69,5693.99
+2023-06-15,IT,Cloud Services,1723.31,3817.92
+2023-07-01,IT,Cloud Services,1278.79,2780.28
+2023-01-09,Sales,Client Meetings,1520.21,9286.37
+2024-02-23,HR,Employee Welfare,584.48,719.29
+2023-12-15,Operations,Maintenance,1935.08,9273.23
+2023-07-26,IT,Hardware,913.28,1997.84
+2023-12-18,Sales,Travel,909.28,4150.32
+2023-12-10,Marketing,Campaigns,858.81,2705.21
+2023-10-21,HR,Training,717.95,1014.37
+2023-02-28,Sales,Travel,847.14,4008.83
+2023-08-27,HR,Recruitment,845.06,933.91
+2023-04-08,Marketing,Campaigns,1757.3,6400.61
+2024-02-03,Operations,Supplies,2224.18,9669.88
+2024-02-24,Finance,Consulting,1092.18,2268.99
+2023-11-08,Operations,Supplies,1270.47,6495.38
+2023-07-05,Sales,Commissions,1114.5,6664.04
+2024-02-09,IT,Cloud Services,1295.86,2833.17
+2023-11-29,HR,Recruitment,821.89,1075.53
+2023-11-04,IT,Hardware,1520.03,4879.14
+2023-09-06,Sales,Commissions,783.57,3133.13
+2023-09-23,Sales,Commissions,1115.51,5432.77
+2023-08-19,Operations,Logistics,1871.46,10397.98
+2023-03-26,HR,Training,504.64,702.17
+2023-05-25,Operations,Logistics,2075.97,10880.37
+2023-06-15,Operations,Supplies,2645.45,11597.81
+2023-06-10,Marketing,Branding,1094.65,2519.32
+2024-01-13,Operations,Supplies,2201.71,8426.72
+2024-01-20,Finance,Auditing,393.4,829.29
+2023-01-05,Marketing,Advertising,1657.59,3907.05
+2023-07-17,HR,Employee Welfare,686.31,1047.0
+2023-11-19,Marketing,Advertising,1068.74,3648.67
+2023-02-24,IT,Hardware,1556.01,2896.51
+2024-01-03,Sales,Travel,1142.76,7238.41
+2023-03-28,Marketing,Advertising,1696.94,5989.4
+2023-04-28,IT,Hardware,1567.0,3121.72
+2023-10-03,HR,Employee Welfare,739.18,1040.4
+2023-01-19,Marketing,Campaigns,1976.12,6757.73
+2023-09-03,HR,Recruitment,724.93,889.86
+2024-02-13,Operations,Maintenance,1176.66,6417.44
+2023-07-15,Sales,Travel,1068.84,5484.61
+2023-09-25,Finance,Auditing,1069.15,1501.07
+2023-04-09,Finance,Compliance,1002.14,1277.48
+2024-02-23,Operations,Maintenance,1640.68,7721.89
+2023-03-17,Marketing,Advertising,1274.11,4293.61
+2024-01-14,IT,Software,1193.52,2104.93
+2024-01-15,Finance,Compliance,1193.95,2165.69
+2023-03-23,Finance,Compliance,1243.02,2731.44
+2023-09-11,Finance,Compliance,1325.86,2615.64
+2024-01-28,Sales,Client Meetings,1052.18,6419.55
+2023-06-28,Finance,Compliance,847.72,1945.33
+2024-02-13,IT,Hardware,1784.82,5503.52
+2023-07-25,HR,Employee Welfare,618.04,825.2
+2023-07-04,Sales,Travel,707.74,2578.84
+2023-04-18,HR,Recruitment,463.15,453.16
+2023-04-18,Finance,Compliance,669.77,1555.21
+2023-11-14,Sales,Commissions,547.26,1919.85
+2023-07-17,Marketing,Campaigns,1420.74,4241.99
+2023-06-28,IT,Hardware,1271.27,2627.03
+2023-08-02,Sales,Commissions,733.82,4059.06
+2023-11-28,Marketing,Campaigns,1263.84,3754.11
+2023-05-18,Operations,Maintenance,1891.52,7437.97
+2023-07-30,Operations,Supplies,1520.2,6476.2
+2023-01-24,HR,Recruitment,569.12,833.01
+2023-09-16,Marketing,Campaigns,919.88,2667.58
+2023-10-23,IT,Hardware,999.88,1887.01
+2023-05-21,Finance,Consulting,797.06,1313.91
+2023-09-06,Operations,Logistics,1731.04,9087.67
+2023-01-22,HR,Employee Welfare,610.57,646.57
+2023-12-19,Marketing,Campaigns,1713.44,4821.99
+2023-02-04,Finance,Auditing,1624.72,2879.63
+2023-07-03,IT,Hardware,1852.94,4762.66
+2023-03-08,Sales,Client Meetings,1222.64,4466.9
+2023-10-24,Marketing,Advertising,678.02,1575.93
+2023-08-14,Sales,Travel,1142.5,4883.41
+2023-11-22,Operations,Maintenance,1496.8,7574.67
+2023-03-11,Marketing,Branding,722.16,1908.85
+2023-03-13,Finance,Auditing,867.09,1633.19
+2023-10-05,Sales,Travel,1146.04,6784.93
+2023-11-16,IT,Cloud Services,1499.07,3849.82
+2023-06-25,HR,Employee Welfare,852.7,1329.63
+2023-01-02,Operations,Supplies,1518.93,6950.81
+2023-11-21,Operations,Maintenance,2763.1,13549.69
+2023-12-13,IT,Cloud Services,1659.6,3690.31
+2024-02-14,IT,Cloud Services,1915.52,4091.96
+2023-08-14,HR,Employee Welfare,552.29,849.44
+2023-05-27,HR,Employee Welfare,427.89,586.15
+2023-09-17,IT,Hardware,976.07,2387.46
+2023-04-07,IT,Cloud Services,1958.27,6359.1
+2023-04-12,Marketing,Campaigns,1179.01,4546.38
+2023-04-21,Marketing,Campaigns,869.24,2836.65
+2023-04-13,Operations,Maintenance,1813.45,9472.15
+2023-03-25,Marketing,Branding,1042.74,2264.74
+2023-03-10,Marketing,Branding,1513.64,5517.2
+2023-07-08,HR,Training,812.69,1236.72
+2023-06-26,HR,Training,633.23,979.2
+2023-08-06,IT,Hardware,1700.64,4717.19
+2023-03-13,IT,Hardware,1128.27,2555.05
+2023-05-24,Marketing,Advertising,1640.2,5208.99
+2023-11-07,Sales,Commissions,1129.88,5628.98
+2023-06-04,HR,Training,827.89,1184.96
+2024-01-30,HR,Training,862.24,942.76
+2023-07-18,Operations,Logistics,1553.11,5699.48
+2023-09-05,IT,Cloud Services,1412.69,2575.55
+2023-01-31,HR,Training,677.37,877.17
+2023-10-12,IT,Software,1575.17,4475.34
+2024-01-09,Sales,Travel,1073.58,5049.5
+2023-08-13,Operations,Logistics,2194.85,10121.97
+2023-04-01,Operations,Maintenance,1786.97,6951.98
+2023-08-08,HR,Recruitment,791.18,1072.24
+2023-02-11,IT,Software,2024.47,4168.03
+2023-05-09,Sales,Travel,1414.61,5279.64
+2023-07-01,HR,Recruitment,736.28,792.66
+2023-11-10,Finance,Auditing,1272.25,2569.36
+2023-10-20,HR,Training,550.2,659.14
+2023-04-27,Sales,Travel,1152.71,4150.07
+2023-09-16,Finance,Auditing,915.42,1857.57
+2023-11-29,Marketing,Branding,1167.46,2896.58
+2023-01-24,HR,Employee Welfare,688.91,827.0
+2023-09-28,Marketing,Advertising,1484.02,4942.04
+2023-12-01,Marketing,Advertising,1239.27,3703.1
+2023-07-23,Sales,Commissions,1120.39,4814.37
+2023-12-23,HR,Recruitment,875.39,1332.4
+2023-10-03,HR,Recruitment,445.8,519.84
+2023-01-01,Sales,Travel,1325.34,6503.7
+2023-03-06,Marketing,Branding,1274.03,2921.35
+2023-08-04,Marketing,Branding,1029.06,3352.86
+2023-01-22,Sales,Travel,1559.44,6531.21
+2023-02-16,Sales,Commissions,798.81,3433.54
+2023-06-08,Finance,Consulting,1243.15,1755.13
+2023-04-11,Finance,Auditing,972.37,1417.8
+2023-01-02,Finance,Consulting,727.28,1000.43
+2023-08-17,Marketing,Campaigns,1598.1,5706.49
+2023-12-21,Sales,Travel,664.32,3467.93
+2023-02-01,HR,Training,344.45,522.65
+2024-02-21,Operations,Logistics,1820.92,8066.69
+2023-03-03,HR,Recruitment,764.05,1143.63
+2023-04-30,IT,Hardware,1140.38,3349.36
+2023-08-30,IT,Hardware,1827.34,3598.31
+2023-04-24,Sales,Commissions,1370.61,7247.96
+2023-12-28,Finance,Auditing,695.84,1560.29
+2023-12-19,Sales,Client Meetings,1122.08,7177.18
+2023-08-24,IT,Hardware,1218.83,3285.08
+2023-10-16,IT,Cloud Services,1309.82,2880.47
+2023-07-23,Finance,Consulting,954.96,2009.48
+2024-01-21,HR,Recruitment,598.39,925.46
+2023-06-28,Finance,Auditing,939.84,1353.24
+2023-09-03,Sales,Commissions,1001.47,3675.26
+2023-05-10,Sales,Commissions,1409.22,5962.59
+2023-11-26,IT,Hardware,1225.3,3489.43
+2023-06-11,Marketing,Campaigns,1323.91,4298.91
+2023-01-26,Finance,Consulting,1035.71,2015.21
+2023-10-26,IT,Hardware,1503.76,3511.94
+2023-01-11,Operations,Supplies,1913.24,9281.21
+2023-03-26,HR,Training,810.56,1046.66
+2023-04-24,Sales,Client Meetings,776.26,3520.97
+2023-09-21,IT,Hardware,1823.71,5604.19
+2023-11-24,Operations,Maintenance,2267.48,11365.58
+2023-01-27,Marketing,Branding,1162.54,3394.29
+2023-10-16,HR,Training,805.47,933.33
+2024-01-02,Marketing,Advertising,1615.58,6249.16
+2023-06-26,HR,Recruitment,543.28,618.93
+2023-09-26,Finance,Compliance,974.29,1258.3
+2023-04-27,Marketing,Campaigns,1371.71,4428.2
+2024-02-21,IT,Cloud Services,1404.05,3468.38
+2023-02-15,Operations,Logistics,2005.83,11216.62
+2024-02-15,HR,Training,688.1,934.37
+2023-09-03,Sales,Client Meetings,1367.63,8693.71
+2024-02-02,Sales,Commissions,1015.42,5207.92
+2023-07-02,HR,Recruitment,514.93,514.28
+2024-02-13,Sales,Client Meetings,1781.24,11185.77
+2023-04-30,Marketing,Branding,1519.54,5530.07
+2023-11-19,Operations,Maintenance,574.08,2474.6
+2023-04-02,Operations,Logistics,1861.77,8953.52
+2023-10-24,HR,Recruitment,663.3,715.21
+2023-11-10,IT,Cloud Services,1556.97,3220.0
+2023-05-23,Marketing,Branding,1336.73,3796.36
+2023-09-15,HR,Recruitment,652.88,674.8
+2023-01-31,HR,Training,707.18,1014.32
+2023-10-08,HR,Recruitment,738.91,637.45
+2023-12-12,IT,Cloud Services,1309.29,4056.88
+2023-02-13,Finance,Compliance,980.6,1748.01
+2023-05-07,IT,Software,1527.76,4252.94
+2023-09-05,HR,Employee Welfare,748.35,920.66
+2024-01-28,Finance,Auditing,1136.91,2587.78
+2024-02-19,IT,Cloud Services,758.6,1982.74
+2023-06-14,Finance,Consulting,1271.03,2950.69
+2023-04-15,Sales,Commissions,670.11,2374.28
+2023-04-11,HR,Employee Welfare,669.75,959.29
+2023-11-13,IT,Software,1606.19,2984.81
+2024-01-21,HR,Recruitment,755.71,1051.33
+2023-01-01,HR,Training,830.44,800.65
+2024-01-31,IT,Cloud Services,1296.2,3450.05
+2023-10-05,Operations,Maintenance,2191.39,8478.12
+2024-01-22,Operations,Maintenance,1952.6,9431.5
+2023-06-10,Sales,Commissions,1361.36,5305.78
+2024-01-07,HR,Training,527.75,602.14
+2023-10-30,IT,Hardware,1411.53,3417.68
+2024-01-19,HR,Employee Welfare,598.85,768.72
+2023-11-15,Sales,Commissions,1251.2,5408.3
+2023-10-07,Operations,Supplies,1913.93,10174.6
+2023-11-07,HR,Employee Welfare,575.5,660.57
+2023-01-29,HR,Training,650.23,901.47
+2024-02-05,Finance,Compliance,1340.17,2375.46
+2023-07-05,Marketing,Advertising,1342.18,4112.78
+2023-03-18,Sales,Client Meetings,1159.6,6860.65
+2023-10-16,Finance,Consulting,1300.61,2807.37
+2023-01-17,HR,Recruitment,649.78,975.19
+2023-04-30,Finance,Compliance,476.87,851.4
+2023-12-07,Sales,Travel,1089.2,4159.43
+2023-09-10,HR,Recruitment,600.02,697.28
+2024-02-28,Operations,Maintenance,1869.24,6302.02
+2023-01-21,Marketing,Advertising,683.54,2623.39
+2023-10-10,Sales,Travel,1163.55,6723.66
+2023-04-02,HR,Recruitment,440.54,580.68
+2023-02-24,Finance,Compliance,540.2,1009.54
+2023-08-14,Finance,Auditing,976.96,1846.54
+2023-07-18,IT,Hardware,1707.87,3891.87
+2023-11-11,HR,Employee Welfare,827.07,1234.2
+2023-01-24,HR,Recruitment,402.8,612.06
+2023-01-25,Finance,Compliance,1028.62,1653.25
+2023-11-24,Sales,Client Meetings,277.73,1192.9
+2024-02-18,HR,Training,596.03,549.43
+2023-03-28,Marketing,Campaigns,1350.18,3115.24
+2023-06-14,Marketing,Advertising,1829.93,6334.06
+2023-11-02,HR,Employee Welfare,633.59,583.31
+2024-01-06,Marketing,Branding,1039.37,3055.19
+2023-10-01,HR,Employee Welfare,576.39,553.93
+2023-04-28,HR,Training,723.48,817.97
+2023-11-19,Operations,Maintenance,1882.94,6187.11
+2023-10-22,Finance,Compliance,755.63,1117.66
+2023-11-02,HR,Employee Welfare,802.75,1096.19
+2023-01-09,IT,Hardware,1495.28,3075.91
+2023-08-31,Marketing,Advertising,887.91,2311.05
+2023-04-05,Operations,Maintenance,2088.52,9465.64
+2023-08-25,Finance,Consulting,688.86,1114.71
+2023-05-15,IT,Software,1587.33,3040.07
+2024-01-06,Finance,Consulting,1146.03,1555.18
+2023-12-10,Marketing,Branding,1537.96,5160.42
+2023-10-01,Finance,Consulting,761.13,1651.32
+2023-06-05,Operations,Maintenance,1820.55,8737.75
+2023-04-26,IT,Hardware,857.08,2718.47
+2023-07-29,Sales,Commissions,1212.41,5391.19
+2024-01-23,Sales,Client Meetings,1264.22,5754.88
+2023-11-01,IT,Software,1753.27,3772.89
+2024-02-28,HR,Recruitment,565.7,552.73
+2023-02-22,Finance,Compliance,1307.06,1818.22
+2023-01-07,Sales,Client Meetings,1015.51,5057.08
+2023-12-30,IT,Cloud Services,1996.98,4017.42
+2024-01-30,HR,Training,736.83,841.48
+2024-01-01,IT,Cloud Services,1875.62,3904.3
+2023-02-10,Marketing,Branding,445.45,1069.17
+2024-01-07,HR,Recruitment,668.19,605.26
+2023-01-27,Operations,Maintenance,1532.13,4901.01
+2023-05-27,Sales,Commissions,1340.06,7181.06
+2024-01-29,IT,Cloud Services,1327.59,3265.18
+2023-12-23,Finance,Compliance,1135.85,2626.92
+2024-01-14,Marketing,Branding,1573.86,4296.66
+2023-09-15,Operations,Maintenance,1546.97,6764.03
+2023-01-06,HR,Training,899.76,882.08
+2023-06-04,IT,Cloud Services,2098.82,3869.52
+2023-09-30,Sales,Travel,840.0,4028.94
+2023-04-08,Operations,Supplies,1594.32,6326.19
+2023-03-25,Marketing,Branding,1292.22,4337.99
+2023-06-01,Marketing,Branding,1436.35,3977.41
+2023-05-16,Finance,Compliance,734.21,1276.48
+2023-12-18,Marketing,Branding,1471.54,4682.4
+2023-08-09,Operations,Logistics,2517.93,9818.18
+2023-07-24,Sales,Travel,1251.32,6546.37
+2023-05-01,IT,Software,1531.54,3507.21
+2023-08-27,Sales,Travel,1068.9,4002.4
+2023-01-12,HR,Recruitment,647.53,950.24
+2023-08-05,Operations,Logistics,1902.82,9678.49
+2023-11-08,Finance,Compliance,785.54,1132.52
+2023-10-13,Finance,Auditing,958.5,1895.92
+2023-12-09,Marketing,Advertising,1708.1,4871.27
+2023-11-27,Finance,Auditing,1357.02,2732.61
+2023-03-31,HR,Recruitment,618.73,760.54
+2023-11-29,Operations,Supplies,2287.89,11367.95
+2023-05-21,Sales,Travel,701.76,3781.28
+2023-05-23,HR,Employee Welfare,631.61,605.26
+2023-08-12,Operations,Supplies,1151.61,6463.94
+2023-11-29,Marketing,Advertising,1751.45,5941.93
+2023-02-16,IT,Cloud Services,1891.15,4613.31
+2023-03-03,Finance,Compliance,1340.6,2764.38
+2023-02-21,IT,Cloud Services,1184.25,3405.01
+2023-10-25,Finance,Auditing,1033.2,1796.1
+2023-12-28,Finance,Consulting,953.09,1654.18
+2023-04-24,Marketing,Branding,1720.77,6318.75
+2023-02-07,Operations,Maintenance,1485.83,6734.72
+2024-02-19,Operations,Supplies,1675.29,6870.39
+2023-06-25,Sales,Commissions,796.14,3707.35
+2024-02-06,Operations,Maintenance,1483.78,7868.19
+2023-09-06,Finance,Consulting,1233.35,1763.02
+2023-04-06,HR,Recruitment,373.18,445.9
+2023-05-01,Sales,Client Meetings,905.05,4566.5
+2024-02-08,Sales,Client Meetings,1414.46,7295.95
+2023-02-15,Operations,Supplies,1701.86,8640.11
+2023-11-30,Marketing,Campaigns,976.92,3098.28
+2023-10-14,HR,Training,663.83,695.35
+2023-08-30,Sales,Client Meetings,1313.96,8528.35
+2023-05-15,Operations,Supplies,1927.9,6398.11
+2024-02-26,IT,Cloud Services,1396.11,3878.1
+2023-11-11,Operations,Supplies,1347.14,7686.53
+2023-12-24,HR,Employee Welfare,678.01,958.33
+2023-05-25,Operations,Supplies,2188.2,7584.48
+2023-02-09,Finance,Auditing,1184.91,2251.2
+2024-02-06,HR,Recruitment,660.02,788.41
+2023-06-26,Marketing,Campaigns,865.25,2248.38
+2023-02-18,IT,Hardware,1124.38,3596.91
+2023-01-25,IT,Cloud Services,1795.55,3533.36
+2024-01-13,HR,Recruitment,683.66,988.29
+2023-08-16,Operations,Maintenance,1849.29,8619.49
+2023-12-10,IT,Cloud Services,1730.84,5061.45
+2023-11-27,Sales,Client Meetings,1102.55,5540.77
+2023-11-09,Finance,Auditing,801.97,1145.33
+2023-01-29,Sales,Commissions,1363.24,8012.6
+2023-03-18,IT,Software,1340.66,4072.34
+2023-07-22,Operations,Supplies,2107.51,11908.95
+2023-11-22,IT,Hardware,1453.39,3632.79
+2023-07-13,Marketing,Campaigns,1262.87,4031.78
+2023-06-02,HR,Training,660.13,885.48
+2023-09-19,Operations,Maintenance,935.5,3311.67
+2023-12-06,Sales,Commissions,1246.29,5463.52
+2023-07-25,Marketing,Branding,641.79,1677.23
+2023-06-02,Operations,Maintenance,1764.31,7479.06
+2023-09-17,Finance,Auditing,1238.61,2037.12
+2023-03-30,Sales,Travel,565.7,3248.58
+2023-09-27,Sales,Travel,1484.87,5951.74
+2023-01-08,Operations,Logistics,1599.05,7493.31
+2023-12-19,Operations,Maintenance,1426.31,8007.33
+2023-04-01,Finance,Consulting,770.51,1569.17
+2023-03-18,IT,Hardware,2149.19,6309.52
+2023-04-04,Finance,Compliance,1257.36,2114.32
+2024-02-05,Finance,Auditing,915.78,1595.34
+2023-11-26,IT,Software,529.1,1028.36
+2024-01-10,Finance,Compliance,1515.55,3332.86
+2023-03-29,HR,Recruitment,715.16,904.62
+2023-08-04,HR,Employee Welfare,582.17,536.48
+2023-11-12,IT,Hardware,2600.87,8346.28
+2023-09-24,HR,Training,487.78,531.13
+2023-10-14,HR,Employee Welfare,882.36,1164.15
+2023-11-10,HR,Recruitment,624.66,555.88
+2023-07-07,Operations,Maintenance,1334.86,6647.28
+2024-02-19,Marketing,Campaigns,1389.27,4661.57
+2024-02-26,Marketing,Campaigns,1632.81,5444.24
+2023-03-12,HR,Training,508.57,499.7
+2023-02-12,HR,Recruitment,575.5,587.51
+2023-10-25,Finance,Consulting,831.23,1702.16
+2023-08-01,Operations,Supplies,2138.99,11048.78
+2024-01-31,IT,Cloud Services,1305.62,3742.78
+2023-09-27,HR,Recruitment,606.2,890.38
+2023-11-07,Marketing,Campaigns,1043.74,3805.21
+2023-08-26,IT,Hardware,1984.03,6078.37
+2023-06-12,Marketing,Campaigns,2195.97,5834.39
+2023-05-18,IT,Software,1728.69,5074.03
+2023-02-11,Finance,Compliance,480.09,1021.38
+2023-05-02,HR,Training,463.85,517.37
+2024-01-11,Operations,Supplies,2234.74,11537.01
+2023-02-18,Sales,Commissions,1054.36,6215.95
+2023-12-22,Sales,Travel,621.83,2600.48
+2023-07-23,IT,Software,1786.68,3476.3
+2023-07-30,Operations,Supplies,1258.14,6359.21
+2023-11-24,IT,Software,2024.89,3816.0
+2023-10-13,Operations,Supplies,1819.44,8060.25
+2023-05-12,Sales,Client Meetings,1157.93,6360.9
+2024-02-06,IT,Software,1434.09,4421.01
+2023-02-04,HR,Recruitment,788.0,1150.9
+2023-11-17,IT,Hardware,1748.79,5374.56
+2023-02-10,Operations,Maintenance,1864.83,8831.53
+2023-04-15,Sales,Travel,657.16,2650.09
+2023-08-13,HR,Employee Welfare,545.97,521.41
+2023-10-14,Finance,Auditing,985.58,2277.01
+2023-09-02,Finance,Auditing,1229.37,2719.13
+2023-01-28,HR,Recruitment,1121.23,1593.05
+2023-01-29,Finance,Compliance,1249.93,1997.05
+2023-06-16,HR,Training,516.97,566.4
+2024-02-08,IT,Software,922.01,2823.3
+2024-01-15,Operations,Supplies,1948.17,10670.28
+2023-12-06,Operations,Supplies,943.73,3988.09
+2023-03-21,Operations,Logistics,1278.43,4923.79
+2023-04-09,Sales,Commissions,1708.56,8724.33
+2023-01-10,Operations,Maintenance,2149.84,11556.51
+2023-02-17,IT,Cloud Services,1558.75,3843.43
+2023-05-12,IT,Software,1342.85,3428.56
+2023-10-17,HR,Recruitment,875.71,1350.51
+2023-11-22,Finance,Consulting,1098.92,1662.48
+2023-01-01,Finance,Consulting,733.33,1244.75
+2023-01-15,HR,Recruitment,675.0,815.6
+2023-06-15,HR,Training,453.02,582.48
+2023-10-03,IT,Cloud Services,901.16,2368.61
+2024-02-18,HR,Recruitment,827.5,1236.94
+2023-02-11,Marketing,Campaigns,1620.84,4307.79
+2023-04-21,IT,Software,1899.07,5976.82
+2023-06-28,Operations,Maintenance,1543.35,4942.41
+2023-02-25,IT,Cloud Services,967.22,3011.44
+2023-01-26,Marketing,Campaigns,1804.87,4550.19
+2023-07-13,Sales,Commissions,880.38,4608.08
+2024-02-23,Sales,Travel,1499.51,7171.43
+2023-04-22,IT,Hardware,1046.52,2134.12
+2023-06-05,Finance,Consulting,759.09,980.88
+2024-01-17,Operations,Logistics,1694.48,9652.85
+2023-02-07,Marketing,Branding,1068.18,2447.53
+2023-10-12,Operations,Maintenance,387.02,2190.93
+2023-11-06,Finance,Consulting,1194.49,1649.08
+2023-09-10,HR,Training,538.13,529.36
+2023-01-03,Sales,Commissions,649.26,2783.72
+2023-01-09,Finance,Auditing,1213.05,2161.31
+2023-05-19,IT,Software,1260.27,3957.88
+2023-01-04,IT,Cloud Services,2013.19,6273.6
+2023-04-04,Finance,Compliance,838.5,1902.7
+2023-01-04,Marketing,Advertising,2004.74,6552.46
+2023-04-12,IT,Hardware,1739.05,4749.56
+2023-09-02,Sales,Client Meetings,589.4,2739.63
+2023-07-24,Finance,Consulting,932.77,1993.26
+2023-12-18,Operations,Supplies,1530.55,6021.19
+2023-05-21,Finance,Consulting,1031.19,2091.01
+2023-01-03,HR,Recruitment,230.14,270.89
+2023-02-28,Sales,Client Meetings,790.26,4371.66
+2023-10-13,Finance,Compliance,496.84,1137.77
+2023-04-02,HR,Employee Welfare,683.24,636.14
+2023-07-18,Finance,Consulting,1351.81,1867.36
+2023-03-05,HR,Training,465.23,411.12
+2023-07-09,Operations,Supplies,1317.82,7096.96
+2023-12-05,Finance,Auditing,869.4,1277.72
+2023-02-24,Sales,Travel,1025.61,3713.58
+2023-04-26,Finance,Auditing,1210.45,2573.87
+2023-10-19,Operations,Supplies,1308.93,6171.97
+2023-03-08,Operations,Supplies,1870.44,9456.1
+2023-05-13,Operations,Maintenance,1215.83,6346.98
+2023-09-28,Operations,Logistics,2340.19,10742.89
+2023-05-11,IT,Cloud Services,1220.27,2163.84
+2024-02-14,Operations,Maintenance,1391.02,5101.04
+2024-02-06,Marketing,Advertising,1583.42,6060.16
+2023-06-17,Operations,Logistics,1312.62,5558.82
+2023-12-31,Marketing,Branding,1586.06,4603.24
+2024-02-06,Sales,Client Meetings,775.84,5035.5
+2023-10-08,IT,Cloud Services,1922.34,4822.5
+2023-11-02,Operations,Supplies,1937.06,10979.55
+2023-11-24,Operations,Maintenance,1640.18,8839.67
+2023-05-27,Operations,Maintenance,1062.11,4733.04
+2023-01-14,Finance,Consulting,1052.48,1958.02
+2023-12-11,HR,Training,622.71,946.01
+2023-06-01,HR,Employee Welfare,847.95,987.05
+2024-01-21,Marketing,Branding,1563.87,3720.01
+2023-03-09,Marketing,Campaigns,1006.69,3877.1
+2023-04-03,IT,Hardware,766.0,1550.33
+2023-07-11,Operations,Logistics,1593.89,8313.38
+2024-01-15,IT,Hardware,1509.48,2716.2
+2023-10-24,IT,Cloud Services,929.9,3014.64
+2023-01-17,Operations,Logistics,2061.7,6734.67
+2023-10-21,HR,Employee Welfare,818.48,849.83
+2024-01-10,Finance,Auditing,878.93,1689.72
+2023-10-22,Sales,Commissions,1308.47,7421.58
+2023-03-08,IT,Cloud Services,1378.01,3254.95
+2023-04-02,IT,Software,1568.92,3012.19
+2023-06-17,IT,Software,1344.6,3430.16
+2023-10-05,Marketing,Branding,1369.54,3561.71
+2023-12-29,Finance,Consulting,957.31,1984.06
+2024-02-11,HR,Training,883.8,1051.93
+2023-11-09,HR,Employee Welfare,1099.59,1079.97
+2023-10-04,Operations,Logistics,1946.42,10202.36
+2024-01-12,Sales,Client Meetings,1510.48,8549.15
+2023-03-24,Finance,Consulting,1521.18,2087.48
+2023-07-11,IT,Hardware,1122.03,2947.0
+2023-03-14,Marketing,Campaigns,1715.56,5396.71
+2023-01-26,HR,Training,516.42,755.25
+2023-11-05,IT,Cloud Services,2268.24,6894.58
+2023-12-14,Finance,Consulting,716.33,1116.05
+2023-05-29,IT,Software,1307.38,3758.18
+2023-06-22,Marketing,Branding,1687.33,6555.35
+2023-07-15,HR,Training,599.32,601.85
+2023-09-15,Marketing,Campaigns,1067.67,2972.25
+2023-03-30,Operations,Supplies,2158.3,11212.46
+2023-08-28,Operations,Logistics,2529.18,13516.88
+2023-02-07,Sales,Travel,1111.06,7046.26
+2023-05-18,HR,Employee Welfare,412.95,371.47
+2023-08-11,Operations,Logistics,1631.45,6930.26
+2023-08-19,Sales,Client Meetings,619.21,3014.9
+2023-02-07,Operations,Maintenance,1695.15,8917.22
+2023-11-21,Marketing,Campaigns,751.18,2543.84
+2023-12-31,Sales,Commissions,1008.15,6456.12
+2023-03-14,Sales,Travel,1056.83,5431.25
+2024-02-21,Operations,Supplies,1984.35,8620.94
+2023-11-25,Sales,Client Meetings,600.37,3699.99
+2023-08-05,Sales,Travel,1450.67,6966.33
+2023-12-22,Finance,Compliance,1074.7,1971.52
+2023-07-26,Marketing,Advertising,1376.21,3293.58
+2023-09-06,Sales,Travel,1065.85,6654.11
+2023-03-03,HR,Training,619.16,633.34
+2023-05-21,HR,Recruitment,773.67,1087.54
+2023-08-02,Marketing,Branding,1214.45,4312.03
+2023-06-24,Finance,Auditing,1309.89,1719.17
+2023-10-19,Sales,Client Meetings,1440.63,5575.04
+2023-12-03,HR,Training,645.16,681.96
+2023-02-07,Sales,Travel,1335.64,4876.92
+2024-02-21,IT,Cloud Services,2029.51,5157.48
+2023-09-25,Operations,Supplies,1698.29,8661.96
+2023-10-08,Finance,Auditing,1155.67,2258.4
+2024-02-17,HR,Training,715.38,1098.6
+2024-01-01,Operations,Logistics,1981.32,7710.7
+2023-06-27,Operations,Logistics,1450.56,5162.43
+2024-02-21,HR,Employee Welfare,808.87,856.07
+2023-03-29,Sales,Client Meetings,893.73,5672.29
+2024-01-17,Finance,Auditing,1065.75,1898.05
+2023-08-07,IT,Cloud Services,1761.6,3341.37
+2023-08-25,Operations,Maintenance,1318.3,4352.83
+2023-04-29,IT,Hardware,1983.59,4927.2
+2024-02-18,IT,Cloud Services,1513.32,2927.34
+2023-10-10,Finance,Consulting,1274.11,2058.54
+2023-05-12,Operations,Maintenance,1955.82,7017.21
+2023-03-22,IT,Hardware,1583.97,5019.06
+2023-02-27,Finance,Compliance,867.24,1312.08
+2023-11-18,Sales,Travel,834.27,4121.64
+2023-05-17,Finance,Auditing,1401.18,2641.87
+2023-05-06,IT,Cloud Services,1913.71,5083.3
+2023-07-14,Operations,Logistics,2267.48,9363.48
+2023-02-23,IT,Cloud Services,1929.71,3882.93
+2023-03-28,HR,Recruitment,857.19,1077.86
+2023-01-11,HR,Employee Welfare,760.85,795.93
+2023-02-16,IT,Hardware,1383.48,3583.19
+2023-05-14,IT,Cloud Services,1401.46,3902.3
+2023-12-03,Operations,Supplies,1758.82,8819.9
+2023-02-28,Finance,Consulting,1664.25,3300.51
+2023-02-26,HR,Employee Welfare,689.7,875.86
+2023-01-21,HR,Employee Welfare,707.89,945.24
+2023-04-23,Marketing,Campaigns,596.42,1344.71
+2023-04-26,HR,Employee Welfare,515.53,607.2
+2023-09-30,Sales,Commissions,1625.26,9268.32
+2023-05-09,HR,Employee Welfare,723.01,846.84
+2023-02-28,IT,Hardware,1742.24,3109.15
+2024-02-21,Marketing,Campaigns,1114.29,2410.56
+2023-12-12,IT,Hardware,1238.36,2306.7
+2024-01-22,Finance,Consulting,660.01,1432.06
+2023-10-04,Operations,Maintenance,2178.25,11763.97
+2023-03-29,IT,Hardware,880.65,2197.97
+2023-09-04,IT,Cloud Services,1332.3,3546.11
+2024-01-14,Operations,Logistics,1810.88,7505.01
+2024-01-31,Operations,Logistics,2115.78,10382.4
+2023-07-17,Finance,Compliance,1255.61,2000.37
+2023-12-19,Operations,Supplies,1444.4,6488.77
+2023-07-06,HR,Training,630.1,684.88
+2024-02-16,HR,Recruitment,669.95,601.86
+2023-03-10,IT,Software,1205.67,3842.17
+2024-02-12,IT,Cloud Services,2164.76,6576.78
+2023-04-06,IT,Software,1299.53,2426.88
+2023-04-23,Operations,Logistics,1344.93,5009.47
+2024-01-20,Sales,Client Meetings,979.27,4646.63
+2023-06-10,Finance,Consulting,1170.93,2652.03
+2023-08-06,Sales,Travel,1331.45,7094.52
+2023-02-11,Finance,Compliance,998.12,1515.49
+2023-05-17,HR,Recruitment,640.36,841.18
+2024-01-16,HR,Training,577.32,739.62
+2023-07-18,Operations,Supplies,2536.66,9855.07
+2023-03-30,IT,Cloud Services,1765.39,3684.15
+2023-06-16,Marketing,Advertising,1497.63,3672.7
+2023-01-09,HR,Recruitment,805.6,846.31
+2023-08-21,Operations,Supplies,1485.4,5348.08
+2024-01-15,Finance,Auditing,1360.08,2063.92
+2023-12-04,Sales,Client Meetings,912.48,4313.08
+2023-08-11,Sales,Travel,1233.47,5261.62
+2023-05-08,Operations,Logistics,1021.32,5452.47
+2023-02-06,Finance,Compliance,1061.75,1467.83
+2023-12-10,Operations,Maintenance,2073.21,11189.23
+2023-07-07,Operations,Supplies,1666.98,5420.66
+2023-11-16,Marketing,Branding,988.4,2375.59
+2023-12-02,Marketing,Advertising,1686.4,5455.17
+2023-10-28,Operations,Maintenance,1705.95,7296.54
+2023-05-03,HR,Recruitment,493.94,631.26
+2023-05-16,Sales,Client Meetings,1199.05,4239.06
+2023-11-21,Operations,Supplies,1724.34,6849.67
+2023-04-21,Marketing,Branding,1108.75,2967.37
+2023-09-29,Operations,Maintenance,2095.77,10967.65
+2023-11-15,Finance,Auditing,833.89,1850.63
+2024-02-04,Finance,Consulting,743.22,1296.39
+2023-09-25,Sales,Travel,1333.82,5297.54
+2024-01-12,Marketing,Advertising,997.05,3316.07
+2023-02-08,Sales,Travel,1430.64,7483.2
+2023-02-25,IT,Software,1449.61,3244.76
+2023-04-04,Marketing,Advertising,1227.41,2808.51
+2024-02-15,IT,Cloud Services,1543.72,2756.81
+2023-05-08,Operations,Logistics,1373.89,5117.5
+2023-08-03,Finance,Auditing,523.67,727.62
+2023-06-27,Operations,Logistics,2105.85,7471.81
+2023-11-29,Finance,Compliance,1175.14,2511.11
+2023-04-05,Operations,Logistics,1627.0,7220.44
+2023-01-07,Marketing,Branding,1308.09,4456.84
+2023-03-30,IT,Software,659.68,1185.56
+2023-09-23,IT,Hardware,1502.11,4591.14
+2023-07-19,IT,Software,1303.39,3312.86
+2023-01-10,Sales,Client Meetings,886.72,5096.82
+2023-06-12,IT,Software,1518.5,3922.72
+2023-01-30,Marketing,Advertising,1574.15,5482.07
+2024-02-17,Marketing,Campaigns,958.25,2137.12
+2023-05-27,Operations,Maintenance,1211.03,6700.22
+2023-12-31,Marketing,Campaigns,1297.05,4333.66
+2023-03-25,Sales,Travel,855.54,4819.94
+2023-04-14,IT,Software,1523.81,2779.04
+2023-06-24,Sales,Commissions,1023.63,3602.74
+2023-10-29,Finance,Compliance,829.78,1446.36
+2023-01-27,IT,Cloud Services,795.68,2222.25
+2023-05-04,HR,Recruitment,583.22,880.78
+2023-02-09,Finance,Auditing,1039.29,1371.0
+2023-09-21,Marketing,Advertising,1357.38,3289.43
+2023-12-12,Marketing,Advertising,1579.41,4287.83
+2023-04-22,Finance,Auditing,853.04,1695.95
+2023-04-30,HR,Employee Welfare,705.1,1094.75
+2023-07-08,HR,Recruitment,567.34,600.19
+2023-03-17,Operations,Logistics,1636.42,8195.07
+2023-11-13,Operations,Maintenance,1027.17,5092.87
+2023-01-18,Operations,Logistics,1477.84,8213.71
+2023-10-26,Sales,Commissions,1208.92,6818.26
+2023-01-17,Operations,Maintenance,1338.91,6125.7
+2023-03-28,Finance,Compliance,1108.83,2000.55
+2023-11-17,IT,Hardware,1875.38,4121.75
+2023-04-11,IT,Hardware,1781.98,5265.69
+2023-05-21,Marketing,Advertising,1061.91,4012.69
+2023-01-07,Finance,Auditing,655.11,1171.57
+2023-03-27,Marketing,Branding,1631.99,4896.85
+2023-02-02,IT,Software,948.23,2269.44
+2023-11-04,Marketing,Campaigns,1109.19,2735.43
+2023-09-11,Sales,Client Meetings,1292.13,5566.61
+2023-08-22,IT,Software,1817.27,4039.46
+2023-10-13,Sales,Travel,1258.85,6318.65
+2024-02-14,Marketing,Campaigns,1144.66,2863.44
+2023-02-25,Operations,Maintenance,1600.61,6608.56
+2023-12-19,Marketing,Branding,1027.33,3365.44
+2023-08-14,Marketing,Campaigns,1487.65,4226.9
+2023-09-02,HR,Training,688.97,1002.74
+2023-11-20,Sales,Commissions,1090.8,4128.88
+2023-08-11,Sales,Client Meetings,787.25,3242.39
+2023-08-17,Finance,Auditing,960.74,2150.45
+2023-07-25,Operations,Supplies,1162.43,4952.08
+2023-04-21,Marketing,Branding,1120.89,4053.61
+2023-05-24,Marketing,Branding,1466.01,3166.56
+2023-09-28,IT,Software,1906.12,5727.58
+2023-06-14,Marketing,Campaigns,974.54,2785.25
+2023-08-11,IT,Software,1414.82,2896.41
+2023-05-14,IT,Software,1859.03,4298.02
+2023-05-15,Sales,Client Meetings,1250.92,6628.75
+2023-02-10,Marketing,Campaigns,1319.43,3551.64
+2023-09-01,Operations,Supplies,1054.61,4506.53
+2023-01-17,HR,Employee Welfare,609.6,737.05
+2023-07-26,Marketing,Campaigns,1917.42,5386.71
+2024-01-03,IT,Hardware,1483.44,4432.97
+2023-02-04,Marketing,Campaigns,1402.49,5087.93
+2024-01-28,IT,Hardware,1340.94,3149.42
+2023-02-24,IT,Cloud Services,965.24,2788.1
+2023-08-31,Sales,Travel,1281.55,5675.56
+2023-08-23,Operations,Maintenance,1589.99,7881.24
+2023-01-15,Marketing,Campaigns,504.06,1103.25
+2023-12-09,Operations,Logistics,1996.52,8837.87
+2023-11-23,IT,Hardware,1080.46,3044.86
+2023-05-22,Finance,Compliance,848.77,1736.96
+2024-01-25,IT,Cloud Services,1686.67,4077.8
+2024-02-29,Marketing,Campaigns,1986.17,4756.98
+2023-06-07,Operations,Logistics,2015.87,11748.69
+2023-05-27,HR,Employee Welfare,462.13,409.24
+2023-12-24,Finance,Compliance,1325.16,2427.95
+2023-09-07,HR,Employee Welfare,620.22,861.84
+2023-01-24,Sales,Travel,1243.75,4834.36
+2023-07-30,Sales,Travel,1425.83,8819.18
+2023-04-25,Marketing,Branding,1869.02,4796.99
+2023-10-24,Marketing,Campaigns,978.6,3343.93
+2023-07-16,Finance,Compliance,558.57,831.09
+2024-01-29,Marketing,Campaigns,1227.13,3290.58
+2023-03-02,IT,Cloud Services,953.96,2803.0
+2023-07-23,IT,Cloud Services,1053.41,2805.09
+2023-07-13,HR,Recruitment,779.79,808.39
+2023-08-09,Marketing,Campaigns,1652.94,6419.85
+2023-10-31,Operations,Maintenance,2136.54,11466.6
+2023-06-12,HR,Employee Welfare,1012.3,1230.88
+2023-01-31,HR,Training,535.62,554.81
+2024-02-20,Sales,Travel,974.17,5751.56
+2023-11-04,IT,Software,1209.31,3467.97
+2023-09-06,HR,Recruitment,406.97,373.87
+2024-01-22,IT,Hardware,2032.1,4383.38
+2023-07-11,Finance,Consulting,835.6,1903.11
+2023-02-02,HR,Employee Welfare,674.87,615.85
+2023-02-01,Marketing,Advertising,1285.45,4808.79
+2023-11-22,IT,Software,1438.09,2911.85
+2023-11-20,IT,Software,1821.14,3889.36
+2023-09-08,Finance,Compliance,897.6,2040.33
+2023-05-25,Operations,Supplies,801.2,2976.59
+2023-10-17,HR,Employee Welfare,627.45,850.27
+2023-07-05,HR,Recruitment,463.25,592.43
+2023-02-11,HR,Employee Welfare,508.8,605.46
+2023-10-19,Marketing,Advertising,1575.87,5183.53
+2023-04-05,Operations,Maintenance,2019.2,10996.59
+2023-09-11,Sales,Client Meetings,1116.6,5787.34
+2023-12-10,HR,Employee Welfare,849.75,1267.68
+2023-11-17,Sales,Client Meetings,1091.88,4632.52
+2023-11-28,HR,Training,443.82,497.07
+2023-08-16,Marketing,Campaigns,1306.87,4490.61
+2023-01-14,IT,Hardware,1690.93,3277.29
+2023-11-20,Finance,Compliance,996.6,1557.58
+2024-02-04,Operations,Maintenance,1508.33,7174.19
+2023-04-15,HR,Employee Welfare,520.18,447.75
+2023-05-03,Finance,Auditing,1074.14,2436.47
+2023-01-05,IT,Cloud Services,2506.75,6173.98
+2023-05-13,Sales,Client Meetings,1402.09,6213.69
+2023-07-27,IT,Software,1189.75,2296.71
+2023-11-03,HR,Recruitment,941.36,815.28
+2024-01-14,Finance,Auditing,840.57,1895.29
+2023-11-03,Operations,Maintenance,1810.48,8988.92
+2024-02-24,Sales,Commissions,1333.61,5172.53
+2023-06-30,Finance,Compliance,784.86,1395.87
+2023-08-10,Operations,Maintenance,1767.91,7302.56
+2023-12-21,Marketing,Branding,1374.41,5327.28
+2023-04-29,Operations,Supplies,1406.16,6852.02
+2023-01-08,Finance,Auditing,818.77,1206.76
+2023-09-25,Marketing,Advertising,1109.73,2628.6
+2023-05-02,Operations,Logistics,1182.87,4780.96
+2023-08-06,Sales,Client Meetings,689.88,3196.49
+2024-02-20,IT,Software,1109.85,2903.14
+2023-12-12,Marketing,Branding,1259.65,3223.65
+2023-08-05,Operations,Maintenance,1284.43,5105.12
+2023-07-31,HR,Employee Welfare,321.47,294.6
+2023-08-27,Marketing,Branding,1664.44,4379.48
+2023-09-20,HR,Recruitment,626.0,638.16
+2023-08-15,Operations,Supplies,1789.47,8447.1
+2023-06-29,Marketing,Campaigns,1187.26,2927.06
+2023-05-01,IT,Cloud Services,2060.82,4608.76
+2024-01-23,Finance,Auditing,1239.5,1627.57
+2023-04-24,Marketing,Advertising,1554.52,5112.33
+2024-01-22,HR,Recruitment,984.36,980.04
+2023-10-18,IT,Cloud Services,1318.76,3885.98
+2024-02-28,Sales,Client Meetings,1477.4,5971.64
+2023-02-25,Operations,Logistics,1559.15,7006.43
+2024-02-08,Marketing,Branding,1631.46,4836.03
+2024-01-07,Operations,Maintenance,972.21,3961.46
+2023-11-25,Finance,Compliance,1036.36,2032.47
+2023-07-03,HR,Employee Welfare,549.38,628.58
+2023-05-19,Operations,Logistics,2039.8,7127.95
+2023-10-25,IT,Hardware,847.36,1577.59
+2023-03-29,IT,Hardware,2037.98,4145.33
+2023-12-21,IT,Hardware,1380.8,4396.74
+2023-12-08,Finance,Consulting,1480.46,2208.9
+2023-10-27,Sales,Travel,324.71,1880.95
+2023-12-09,Marketing,Campaigns,1581.45,4678.19
+2023-05-21,HR,Training,775.8,1132.19
+2023-03-30,Marketing,Branding,1273.35,4385.59
+2023-12-13,Sales,Commissions,1356.93,5178.3
+2024-02-25,Operations,Supplies,1898.69,6314.09
+2023-12-02,Marketing,Advertising,655.89,2208.83
+2023-06-19,IT,Cloud Services,1114.16,3263.06
+2023-01-17,Sales,Commissions,1109.32,5422.19
+2023-08-07,Operations,Supplies,1757.66,5663.24
+2024-02-21,HR,Recruitment,881.48,1218.33
+2023-09-29,Finance,Compliance,964.49,1266.58
+2023-09-13,Operations,Supplies,1293.19,6736.18
+2023-02-28,Finance,Compliance,1063.43,1522.01
+2024-02-25,Operations,Supplies,919.55,4180.49
+2023-08-09,HR,Training,548.43,633.25
+2023-07-26,Finance,Auditing,979.24,1802.97
+2024-02-12,HR,Training,493.88,619.5
+2023-03-18,Marketing,Branding,1013.23,2439.08
+2023-04-02,Marketing,Campaigns,1184.13,3916.51
+2023-10-08,Sales,Travel,1356.8,6663.4
+2023-04-22,Finance,Compliance,819.64,1656.02
+2023-08-09,Finance,Compliance,1136.92,2486.48
+2024-01-16,IT,Software,1822.78,4661.91
+2024-01-26,IT,Hardware,1331.22,3176.16
+2023-07-15,HR,Employee Welfare,667.38,1031.81
+2023-08-07,Marketing,Campaigns,1302.94,3049.3
+2023-07-27,Sales,Commissions,1275.61,7319.06
+2023-09-09,IT,Hardware,2045.79,4279.98
+2024-01-14,Finance,Compliance,823.2,1913.71
+2023-09-12,Operations,Logistics,2027.05,10286.11
+2023-05-08,IT,Software,1382.09,3927.3
+2023-07-26,Sales,Commissions,701.29,3022.7
+2023-07-08,IT,Software,1133.13,2981.88
+2023-05-22,Operations,Supplies,2416.03,13211.87
+2023-12-10,Finance,Auditing,1164.73,2267.87
+2023-05-21,Marketing,Campaigns,1694.94,6442.43
+2023-01-08,Operations,Supplies,1861.02,9595.09
+2023-02-09,IT,Cloud Services,1454.81,3135.95
+2023-04-25,Finance,Compliance,1227.27,1566.6
+2023-09-29,Operations,Supplies,1016.44,4419.21
+2023-12-19,IT,Cloud Services,1312.64,3836.77
+2023-10-28,IT,Hardware,1592.55,3379.24
+2023-12-23,Operations,Maintenance,1638.82,5567.09
+2024-01-13,IT,Software,1490.1,3012.72
+2024-01-17,Sales,Travel,1138.82,4620.76
+2023-03-09,Sales,Client Meetings,842.48,4026.74
+2023-09-03,Operations,Maintenance,2554.08,9102.97
+2024-02-17,Marketing,Branding,1686.78,3895.49
+2023-11-23,Sales,Client Meetings,1130.13,6288.14
+2023-02-26,IT,Software,1876.59,4644.73
+2023-03-03,Marketing,Campaigns,1278.9,4513.12
+2023-01-26,IT,Hardware,1944.69,4825.49
+2023-01-25,Operations,Maintenance,1951.94,10942.2
+2023-02-12,IT,Cloud Services,1901.22,5572.51
+2023-11-20,Operations,Supplies,1320.62,7568.27
+2024-02-12,HR,Recruitment,599.65,856.43
+2023-10-19,Finance,Consulting,1069.5,1940.84
+2024-02-11,Sales,Commissions,1473.89,6874.75
+2023-02-18,Sales,Commissions,1132.86,5369.28
+2023-01-15,Finance,Consulting,1093.45,1798.88
+2023-02-21,Sales,Commissions,1405.18,8701.23
+2023-04-30,IT,Software,1046.03,3073.3
+2023-05-13,Marketing,Campaigns,1325.34,3852.34
+2024-01-23,Operations,Logistics,1321.2,4870.43
+2024-01-28,Finance,Compliance,1296.93,1720.34
+2023-03-24,HR,Training,453.96,483.53
+2024-02-11,Sales,Commissions,600.38,3498.95
+2023-01-15,Operations,Logistics,672.96,3338.55
+2023-02-14,Marketing,Campaigns,1547.02,5310.24
+2023-06-14,Marketing,Campaigns,1832.43,4066.76
+2023-01-30,Operations,Supplies,2354.77,8400.99
+2023-11-16,Sales,Travel,1161.12,6260.66
+2023-04-15,Marketing,Advertising,928.1,2647.53
+2023-05-09,IT,Software,1484.2,3869.99
+2024-02-14,Marketing,Branding,1413.04,3215.89
+2023-09-10,Finance,Auditing,986.89,2305.07
+2023-03-30,Marketing,Advertising,1479.55,5403.62
+2023-04-21,Marketing,Branding,1496.31,3788.88
+2023-10-18,IT,Software,1649.65,4888.69
+2024-01-29,Marketing,Campaigns,1345.16,4047.29
+2023-08-12,Marketing,Campaigns,903.17,2344.46
+2023-04-08,IT,Software,934.33,2063.94
+2024-01-06,Operations,Supplies,1408.35,8089.52
+2023-08-14,Sales,Client Meetings,995.86,4595.29
+2023-07-13,IT,Cloud Services,1695.73,4070.74
+2023-07-06,Finance,Compliance,969.72,2163.17
+2023-09-28,Marketing,Branding,1922.08,6298.23
+2023-01-28,HR,Training,750.33,749.71
+2023-06-05,Sales,Commissions,914.71,3608.7
+2023-03-28,Marketing,Advertising,1192.31,2523.69
+2023-11-02,IT,Cloud Services,1644.74,4322.75
+2024-01-10,Sales,Client Meetings,823.48,3432.96
+2024-01-31,HR,Recruitment,978.51,830.33
+2023-12-08,Sales,Client Meetings,918.49,4883.88
+2023-08-15,Marketing,Campaigns,1069.02,3129.13
+2023-03-27,Operations,Supplies,2692.08,10827.67
+2023-04-01,Operations,Logistics,1680.06,9209.37
+2023-12-29,Finance,Consulting,568.56,1160.69
+2023-12-28,HR,Training,529.03,766.84
+2023-06-14,Operations,Logistics,2436.0,13597.25
+2023-12-30,Sales,Travel,1503.81,7016.18
+2023-05-01,Sales,Commissions,1473.53,8100.22
+2023-09-13,HR,Employee Welfare,758.5,915.8
+2023-03-12,Sales,Travel,952.73,4708.42
+2023-04-21,HR,Recruitment,634.3,806.53
+2023-01-15,Finance,Consulting,750.79,989.72
+2023-11-30,Marketing,Advertising,918.5,3304.57
+2023-03-08,Finance,Consulting,1112.46,1678.62
+2023-01-21,Operations,Supplies,1500.3,7990.94
+2023-08-23,Operations,Supplies,1663.85,8853.52
+2024-02-05,Operations,Logistics,1555.58,8712.11
+2023-12-08,Marketing,Branding,1006.71,2859.6
+2023-06-23,Finance,Auditing,808.23,1693.0
+2023-12-28,Sales,Commissions,1074.15,6376.08
+2023-10-30,Sales,Client Meetings,1099.46,5404.16
+2024-02-23,IT,Hardware,1046.86,2122.39
+2023-06-29,Marketing,Branding,1477.45,3962.93
+2023-07-29,HR,Employee Welfare,547.14,509.45
+2023-12-30,IT,Software,1206.62,2377.47
+2023-03-29,Finance,Consulting,1213.29,1898.27
+2023-07-27,Finance,Auditing,696.46,1030.29
+2023-03-19,Marketing,Branding,1359.09,4371.54
+2023-08-28,Operations,Logistics,1341.42,5465.1
+2023-03-11,IT,Hardware,1908.38,3703.73
+2023-02-14,Finance,Consulting,1252.49,2300.81
+2024-01-19,Operations,Logistics,1111.83,3687.04
+2023-04-13,Marketing,Branding,1563.64,4152.74
+2023-04-14,IT,Software,1506.74,4716.54
+2023-05-05,Operations,Logistics,2131.95,11759.82
+2023-01-05,Sales,Client Meetings,1234.36,7775.66
+2023-02-06,HR,Training,570.26,694.81
+2023-05-25,IT,Cloud Services,1470.94,4096.17
+2023-01-19,Sales,Client Meetings,1081.85,5759.61
+2023-04-04,Finance,Auditing,904.41,1633.56
+2023-02-15,HR,Training,720.17,980.15
+2023-11-24,IT,Cloud Services,1875.84,4874.06
+2023-11-29,IT,Software,1745.19,3641.14
+2023-11-27,HR,Recruitment,627.54,780.23
+2023-04-19,Marketing,Campaigns,1469.81,4258.39
+2023-12-01,Operations,Logistics,1489.08,7948.93
+2023-09-17,HR,Training,648.43,591.21
+2024-02-22,Sales,Client Meetings,969.75,3902.23
+2023-07-19,Sales,Commissions,1188.1,6220.59
+2023-03-17,IT,Cloud Services,2455.22,5641.18
+2024-01-06,IT,Hardware,1765.3,4496.61
+2023-10-12,Finance,Consulting,1194.23,2315.64
+2023-08-22,Operations,Supplies,1849.09,5922.11
+2023-12-03,Finance,Compliance,1081.39,1962.94
+2023-03-30,Sales,Travel,1013.11,3661.99
+2023-09-29,IT,Software,1619.1,4053.29
+2024-01-31,Marketing,Advertising,1197.6,3422.25
+2023-03-04,HR,Training,831.42,821.74
+2023-08-24,HR,Training,495.45,581.11
+2023-01-22,Sales,Travel,1585.32,9401.52
+2023-01-13,IT,Cloud Services,1714.95,3633.34
+2023-11-14,Sales,Travel,1020.29,6093.48
+2023-08-14,HR,Employee Welfare,740.06,965.28
+2023-12-09,IT,Hardware,1620.38,4743.57
+2023-03-30,Marketing,Advertising,1461.89,4810.69
+2023-09-04,IT,Software,1549.23,3145.2
+2023-09-28,Finance,Compliance,1480.22,2304.67
+2023-01-20,Finance,Auditing,1133.2,1633.73
+2023-06-22,Sales,Client Meetings,874.78,5042.8
+2023-01-11,Operations,Supplies,2279.58,10946.86
+2023-11-02,Sales,Commissions,1329.63,6698.33
+2024-02-17,Marketing,Advertising,1281.17,3160.26
+2023-12-07,IT,Cloud Services,1205.61,3539.86
+2024-02-25,IT,Hardware,1591.18,2882.96
+2023-03-11,Sales,Travel,1409.27,6372.34
+2023-01-20,Operations,Logistics,1853.37,6646.76
+2024-01-20,IT,Cloud Services,2264.37,4823.54
+2023-07-06,Marketing,Branding,1155.57,3709.68
+2024-02-07,Finance,Consulting,1254.7,2761.94
+2023-02-11,Sales,Commissions,831.43,5086.47
+2023-07-18,HR,Training,516.02,562.84
+2023-09-03,HR,Training,613.66,763.06
+2023-03-22,IT,Hardware,1287.03,3608.35
+2023-11-17,Sales,Client Meetings,1259.31,4956.48
+2023-09-22,IT,Hardware,820.12,1472.13
+2023-12-16,HR,Recruitment,392.83,452.26
+2023-12-29,HR,Training,631.97,549.41
+2023-05-23,Finance,Compliance,1115.74,2551.3
+2023-04-09,HR,Training,497.64,748.55
+2023-03-21,IT,Cloud Services,1892.91,4744.71
+2023-09-22,Finance,Consulting,1077.11,2354.85
+2024-02-17,Operations,Maintenance,1599.81,6865.99
+2023-09-25,Finance,Compliance,1341.6,2796.36
+2023-05-21,Operations,Logistics,1359.28,5522.09
+2024-01-24,IT,Hardware,1357.54,3648.45
+2023-12-18,Finance,Auditing,1399.58,1826.01
+2023-12-26,Sales,Client Meetings,1230.59,6201.74
+2023-09-08,Operations,Logistics,1308.36,6997.9
+2023-04-09,Finance,Consulting,1343.65,1874.01
+2023-06-01,Finance,Consulting,1089.92,1543.64
+2023-09-04,Operations,Supplies,1970.74,9955.69
+2023-04-22,Sales,Commissions,895.12,4008.07
+2023-10-30,Finance,Compliance,1180.77,2621.62
+2024-01-04,Finance,Consulting,1513.93,3346.8
+2023-12-12,Operations,Supplies,1629.08,8253.69
+2023-01-17,Sales,Travel,1310.93,6692.78
+2024-02-16,Sales,Commissions,835.25,4307.13
+2023-08-30,HR,Employee Welfare,803.7,1134.16
+2023-12-28,Marketing,Branding,1351.7,5178.29
+2023-06-01,HR,Recruitment,785.42,1017.67
+2023-06-11,Finance,Auditing,849.62,1194.21
+2023-11-27,Operations,Logistics,1893.28,9317.8
+2023-07-20,IT,Software,1110.33,2123.33
+2023-07-25,Finance,Compliance,1421.89,2357.56
+2023-04-17,Sales,Commissions,1259.53,5725.21
+2023-05-15,IT,Software,1608.09,3871.74
+2023-01-03,Sales,Client Meetings,1111.8,5712.61
+2023-01-03,Marketing,Advertising,1215.77,3492.65
+2023-05-17,Operations,Supplies,1891.27,9638.67
+2023-03-10,Marketing,Advertising,1000.19,2659.99
+2023-06-29,Operations,Logistics,1618.52,8783.05
+2023-05-14,Operations,Supplies,2195.51,7468.87
+2023-03-15,Sales,Client Meetings,1191.08,7547.74
+2023-04-22,Sales,Client Meetings,1229.55,6192.79
+2023-03-27,Operations,Logistics,1875.32,9916.98
+2023-11-21,Sales,Client Meetings,920.81,4755.61
+2023-10-18,Operations,Logistics,973.28,5459.3
+2023-07-09,Finance,Auditing,1220.81,2240.58
+2023-05-27,Sales,Travel,1418.0,7096.17
+2023-09-13,Marketing,Branding,1147.66,3203.25
+2023-06-05,Operations,Logistics,1227.21,4606.35
+2023-04-17,Marketing,Branding,1310.92,3116.47
+2023-08-24,Sales,Commissions,923.57,4159.93
+2023-02-04,IT,Hardware,1364.98,3440.08
+2023-05-05,Sales,Travel,1077.31,5225.82
+2023-12-13,IT,Hardware,919.18,1666.94
+2023-01-30,Sales,Commissions,926.15,4150.71
+2023-03-24,Sales,Client Meetings,857.85,5549.05
+2023-09-23,Finance,Compliance,911.14,1771.22
+2023-01-11,Operations,Maintenance,2283.71,10687.14
+2023-03-10,IT,Hardware,1122.07,3240.12
+2023-02-25,Finance,Auditing,720.78,1169.87
+2023-08-28,Sales,Travel,1351.97,8040.8
+2023-02-05,HR,Recruitment,647.06,843.4
+2024-02-01,Sales,Client Meetings,1523.4,7840.2
+2023-10-04,HR,Recruitment,754.0,874.84
+2023-03-08,Finance,Auditing,982.77,2239.63
+2023-02-05,Sales,Travel,1172.08,6884.35
+2023-07-09,IT,Cloud Services,1307.79,2561.24
+2024-01-31,HR,Training,635.44,936.69
+2024-02-13,Marketing,Advertising,1774.83,6615.75
+2023-11-15,IT,Cloud Services,1142.04,2632.22
+2023-12-08,Marketing,Advertising,1041.2,3121.49
+2024-01-22,IT,Hardware,1755.13,3551.51
+2024-02-26,Operations,Supplies,1526.74,8146.84
+2023-12-13,Operations,Maintenance,1816.1,9233.91
+2023-04-27,Operations,Logistics,1900.93,9017.31
+2023-05-12,Finance,Consulting,694.11,1394.73
+2023-06-25,Marketing,Advertising,559.41,2180.11
+2023-02-26,Sales,Travel,1005.41,5483.08
+2023-09-14,Marketing,Campaigns,1615.28,4251.56
+2023-11-25,IT,Hardware,1371.7,4119.51
+2024-02-15,Sales,Client Meetings,1294.75,4972.39
+2023-12-07,Operations,Supplies,2013.82,7398.36
+2023-02-22,Sales,Commissions,1325.28,7784.79
+2023-06-17,Sales,Commissions,1322.02,8049.32
+2023-04-20,IT,Cloud Services,1806.08,5660.15
+2023-02-18,IT,Cloud Services,1103.04,2225.26
+2023-03-12,Operations,Maintenance,1998.94,11027.81
+2023-05-18,Marketing,Advertising,1832.04,4965.62
+2023-07-04,IT,Software,2114.36,6005.77
+2023-09-06,Finance,Compliance,1149.21,2396.55
+2023-07-30,Finance,Auditing,1019.4,2040.71
+2024-02-16,Marketing,Campaigns,971.58,2059.6
+2024-02-09,HR,Recruitment,429.33,377.42
+2023-11-06,Finance,Auditing,876.57,1739.68
+2023-09-26,Operations,Logistics,1632.62,7779.59
+2023-05-14,Finance,Consulting,752.82,1369.26
+2023-09-26,IT,Cloud Services,930.37,2952.64
+2023-08-01,IT,Cloud Services,2030.08,6123.36
+2023-02-26,HR,Training,723.97,953.02
+2024-01-03,Finance,Auditing,954.12,1507.57
+2023-01-06,IT,Hardware,1445.62,2756.39
+2024-01-17,Finance,Compliance,708.47,1256.81
+2023-01-14,Sales,Travel,852.05,3796.81
+2023-05-30,Sales,Client Meetings,1220.61,5875.89
+2023-01-21,Sales,Travel,965.65,4262.99
+2023-08-22,Operations,Maintenance,1082.42,5343.72
+2023-01-09,Sales,Travel,654.93,3698.21
+2023-08-25,IT,Software,670.5,1535.59
+2023-08-18,Finance,Auditing,1176.22,2236.44
+2023-02-20,IT,Cloud Services,1630.71,3044.15
+2023-09-23,HR,Recruitment,850.46,719.15
+2023-12-09,Marketing,Branding,1739.12,3909.95
+2023-12-22,Finance,Compliance,1034.23,1863.12
+2023-01-06,IT,Software,439.84,1318.62
+2023-04-17,Finance,Auditing,659.05,1510.88
+2023-09-08,IT,Software,1647.83,4702.94
+2023-01-07,Finance,Auditing,833.17,1072.66
+2023-12-23,Operations,Supplies,732.54,2429.4
+2023-07-28,Marketing,Advertising,1189.27,3832.77
+2023-01-29,Marketing,Branding,1069.18,3631.55
+2023-02-16,Operations,Supplies,990.52,5631.7
+2023-02-22,Marketing,Branding,1015.13,2795.75
+2023-10-16,IT,Hardware,1880.98,4535.57
+2023-09-12,Operations,Supplies,1498.59,7158.5
+2024-01-10,Marketing,Advertising,1157.0,4067.76
+2023-07-07,Finance,Consulting,731.07,1005.91
+2023-02-16,Finance,Consulting,1152.47,2328.29
+2023-10-13,Marketing,Branding,1320.02,4987.82
+2023-04-16,IT,Software,997.11,2787.56
+2023-03-20,IT,Hardware,1818.75,5470.88
+2023-04-01,Operations,Maintenance,1990.0,8096.79
+2023-12-22,Operations,Supplies,1162.95,5221.28
+2023-09-15,Marketing,Campaigns,1044.01,2580.37
+2023-05-30,Sales,Client Meetings,1104.37,6227.59
+2023-10-24,Operations,Supplies,1817.92,5796.15
+2023-11-10,IT,Hardware,854.6,2526.45
+2023-04-19,Marketing,Branding,1847.95,5577.81
+2023-12-03,Finance,Consulting,935.01,1892.93
+2024-01-11,Finance,Consulting,461.77,675.27
+2023-07-15,Sales,Travel,1157.69,6734.84
+2024-01-24,IT,Hardware,1546.77,4627.52
+2023-02-21,Sales,Commissions,1058.73,4357.85
+2024-01-10,HR,Recruitment,267.56,244.85
+2023-12-03,Operations,Supplies,1328.56,6718.79
+2023-04-25,Finance,Consulting,588.75,989.59
+2024-01-22,IT,Software,1285.52,3334.59
+2023-11-20,Marketing,Branding,838.0,2341.25
+2023-11-18,Marketing,Advertising,1197.88,2743.5
+2023-09-16,Marketing,Advertising,1034.11,3880.89
+2024-02-28,HR,Employee Welfare,560.42,479.48
+2023-07-13,Operations,Supplies,1673.98,8311.51
+2023-01-29,Marketing,Advertising,1030.25,3257.35
+2023-06-25,IT,Software,1199.15,2503.02
+2023-06-24,IT,Hardware,1310.76,4151.74
+2023-01-21,Sales,Commissions,1488.01,6995.22
+2024-01-22,Sales,Commissions,1310.16,4739.86
+2023-04-03,Finance,Auditing,1177.99,2219.28
+2023-03-24,Finance,Auditing,757.74,1272.23
+2023-06-24,HR,Training,905.93,1095.75
+2024-02-08,Marketing,Campaigns,723.86,1948.68
+2023-06-24,IT,Software,612.7,1424.33
+2023-02-04,HR,Recruitment,496.68,574.08
+2023-01-03,IT,Cloud Services,1409.11,4368.73
+2023-08-23,Sales,Commissions,1501.83,7062.42
+2024-01-30,Operations,Maintenance,1958.04,10987.3
+2023-02-15,Finance,Consulting,768.94,1750.85
+2023-03-27,Finance,Consulting,712.33,1558.89
+2024-02-01,Finance,Consulting,999.98,1777.28
+2023-10-08,Finance,Auditing,927.08,1887.47
+2023-10-12,Finance,Auditing,1040.0,1892.93
+2023-11-09,IT,Hardware,1324.32,3460.34
+2023-01-03,Sales,Commissions,884.41,5329.49
+2023-08-03,Finance,Auditing,1154.59,2090.81
+2024-01-22,Operations,Maintenance,2273.17,11075.14
+2023-10-25,Finance,Compliance,717.15,1174.04
+2024-01-18,Finance,Compliance,1221.85,1587.08
+2023-05-02,Sales,Travel,775.9,4504.39
+2023-07-23,Sales,Client Meetings,1530.2,6491.92
+2023-07-20,Finance,Auditing,1049.0,1323.92
+2023-02-10,Operations,Maintenance,1415.84,7259.33
+2023-03-13,Marketing,Campaigns,1060.44,3689.09
+2023-11-09,Marketing,Branding,1632.6,3972.71
+2023-04-13,Marketing,Campaigns,2067.13,4470.76
+2023-12-22,Sales,Commissions,565.2,2597.5
+2023-12-14,Sales,Travel,1275.36,4829.3
+2023-01-27,Operations,Logistics,1736.04,5623.45
+2023-11-18,Operations,Logistics,1703.39,5540.99
+2023-03-25,Operations,Supplies,1607.86,7552.91
+2023-11-17,Operations,Logistics,1316.9,6939.01
+2023-08-05,Finance,Consulting,900.56,1679.25
+2023-07-15,HR,Employee Welfare,788.3,671.11
+2023-07-29,Operations,Supplies,2246.63,8604.62
+2023-06-02,Marketing,Branding,1441.8,4222.58
+2023-08-16,Sales,Client Meetings,1302.03,7090.77
+2024-02-07,IT,Hardware,1471.4,4737.87
+2023-06-21,Marketing,Branding,1708.59,4812.09
+2023-07-12,Operations,Supplies,2038.06,9741.53
+2023-04-10,Finance,Auditing,948.91,1210.95
+2023-12-02,Operations,Maintenance,1312.29,7177.23
+2023-04-16,HR,Training,614.11,829.9
+2023-02-15,Sales,Travel,1666.56,10147.84
+2024-02-02,Finance,Auditing,1050.07,1871.19
+2024-02-21,IT,Cloud Services,1572.66,4072.19
+2024-01-17,Finance,Consulting,952.11,1948.64
+2024-02-01,IT,Hardware,1421.31,2859.5
+2023-01-18,Sales,Client Meetings,1144.98,6453.78
+2023-10-08,Finance,Consulting,801.01,1371.2
+2023-12-10,Marketing,Advertising,1397.3,4329.74
+2023-10-23,Operations,Supplies,1876.99,9531.66
+2023-01-31,IT,Hardware,1525.55,4509.25
+2023-03-18,IT,Hardware,1793.18,5068.68
+2023-01-28,Operations,Supplies,1941.71,10636.6
+2023-09-02,IT,Software,1119.02,3519.21
+2023-09-07,Finance,Compliance,908.16,2037.09
+2023-03-19,Sales,Client Meetings,875.03,3384.23
+2023-01-15,Operations,Maintenance,2580.67,11152.68
+2023-07-05,IT,Software,1506.9,3166.69
+2023-04-21,Sales,Client Meetings,1048.99,5833.1
+2023-05-31,Sales,Travel,1102.59,7010.25
+2023-02-14,HR,Training,613.34,551.74
+2023-02-22,IT,Hardware,1124.76,2195.76
+2024-01-21,HR,Training,524.15,655.08
+2023-12-28,Finance,Consulting,461.99,665.03
+2024-01-13,Sales,Commissions,1296.41,7350.24
+2024-02-15,IT,Software,1679.45,4158.99
+2023-01-28,HR,Training,425.85,531.09
+2023-11-21,IT,Hardware,1611.46,3634.15
+2023-02-28,HR,Employee Welfare,589.2,900.9
+2023-06-11,Operations,Logistics,1622.44,8747.36
+2023-12-14,Marketing,Campaigns,1739.08,5026.0
+2023-06-24,Operations,Maintenance,1111.45,4381.49
+2023-05-01,Finance,Compliance,1128.75,2133.46
+2023-09-30,Operations,Supplies,2045.84,11181.88
+2023-11-09,Operations,Supplies,1652.73,6979.83
+2023-05-03,Sales,Client Meetings,1280.07,8064.62
+2023-04-12,Finance,Auditing,706.53,1381.54
+2023-10-29,Sales,Travel,1264.39,5687.19
+2024-01-30,Marketing,Campaigns,1521.6,4337.01
+2024-02-14,Finance,Auditing,931.34,1927.1
+2023-10-17,Sales,Commissions,1033.31,3722.89
+2024-02-10,Operations,Logistics,1791.98,6952.29
+2024-02-15,IT,Software,1787.85,5482.88
+2023-08-25,IT,Software,1896.97,3603.48
+2023-04-18,IT,Software,1222.4,2160.41
+2023-10-29,Finance,Consulting,858.36,1296.73
+2023-08-08,Marketing,Campaigns,2090.73,6809.38
+2023-08-17,Operations,Logistics,2045.74,9272.3
+2024-01-13,Sales,Client Meetings,1140.51,5523.37
+2023-05-26,Finance,Consulting,1018.97,1325.44
+2023-03-13,IT,Hardware,1819.55,5102.37
+2023-01-20,IT,Software,1687.26,4227.2
+2023-06-14,Marketing,Advertising,1220.1,2984.24
+2023-08-19,Finance,Consulting,790.14,1168.51
+2023-05-11,Marketing,Campaigns,1210.4,3106.64
+2023-07-01,HR,Training,823.48,1054.77
+2023-10-01,Finance,Auditing,1192.98,1584.45
+2023-10-15,Finance,Auditing,665.99,1106.7
+2024-01-01,Operations,Maintenance,2112.74,12162.37
+2023-12-03,HR,Employee Welfare,509.31,623.0
+2024-02-11,HR,Recruitment,800.93,867.55
+2023-06-12,Finance,Consulting,1133.6,1819.64
+2023-03-22,Operations,Supplies,816.09,3795.9
+2023-11-18,Finance,Compliance,1016.23,1468.89
+2024-02-20,HR,Training,625.5,956.91
+2023-07-29,Sales,Commissions,912.62,3830.28
+2023-12-22,Operations,Maintenance,2479.16,8634.75
+2023-06-08,Sales,Travel,1262.04,6512.49
+2023-05-16,HR,Recruitment,527.48,794.24
+2023-06-27,Sales,Travel,1539.37,7785.91
+2023-01-18,Operations,Logistics,1904.37,6911.08
+2023-01-28,IT,Hardware,215.33,511.53
+2024-02-04,Sales,Client Meetings,630.54,3028.21
+2023-05-20,Operations,Logistics,2229.92,9502.19
+2023-09-05,Finance,Compliance,951.41,1327.85
+2023-08-02,Sales,Commissions,1159.17,5663.11
+2023-07-17,Marketing,Advertising,612.8,1755.01
+2023-03-16,Marketing,Advertising,1966.11,6346.53
+2023-02-08,HR,Employee Welfare,736.97,904.84
+2023-10-18,Operations,Maintenance,1534.96,8354.29
+2023-12-27,Sales,Commissions,1382.66,5617.51
+2023-10-02,IT,Software,1857.44,3932.68
+2023-10-26,HR,Employee Welfare,798.18,769.37
+2023-06-18,Sales,Commissions,901.72,5111.6
+2024-02-11,IT,Software,1321.32,3999.39
+2023-10-21,HR,Training,684.21,822.19
+2023-01-29,Sales,Travel,1210.59,4568.45
+2023-09-21,HR,Employee Welfare,748.25,638.47
+2023-08-21,IT,Hardware,1371.93,3784.03
+2023-08-01,HR,Recruitment,364.48,392.92
+2023-05-03,Marketing,Campaigns,910.24,2651.64
+2023-04-30,Sales,Travel,1096.9,6575.09
+2023-04-16,Marketing,Campaigns,1116.39,2774.47
+2023-06-08,Sales,Commissions,833.3,3240.94
+2023-06-04,HR,Recruitment,518.2,802.48
+2023-10-27,HR,Training,753.58,851.61
+2024-01-21,Sales,Travel,1103.29,4641.47
+2023-03-22,Finance,Consulting,866.05,1728.68
+2023-11-17,Operations,Logistics,1421.02,8029.82
+2023-04-04,Sales,Commissions,1121.37,5217.27
+2023-05-13,HR,Employee Welfare,584.02,699.46
+2024-02-09,Sales,Client Meetings,999.43,4578.78
+2023-02-27,Sales,Client Meetings,1197.88,5539.25
+2023-01-23,Operations,Supplies,1594.79,9138.0
+2023-03-28,Finance,Consulting,765.71,1396.78
+2023-02-22,Finance,Compliance,1285.06,2976.89
+2023-01-28,Sales,Travel,822.43,3259.37
+2023-10-13,Finance,Compliance,1198.6,2802.03
+2023-03-19,HR,Recruitment,769.83,648.64
+2024-01-31,Marketing,Campaigns,1242.33,3274.27
+2023-02-17,Operations,Logistics,1910.43,6294.03
+2023-02-02,Marketing,Branding,1063.4,2598.36
+2023-02-18,Finance,Auditing,1026.39,1574.58
+2023-12-12,Operations,Supplies,1404.15,7503.24
+2023-09-01,Operations,Maintenance,1360.77,7491.91
+2023-12-05,Finance,Consulting,661.07,951.77
+2023-01-14,Operations,Supplies,1170.33,5004.36
+2023-06-13,Sales,Commissions,843.26,5241.07
+2023-12-12,HR,Training,700.56,592.52
+2023-06-17,HR,Recruitment,555.78,655.07
+2023-11-21,Operations,Maintenance,1800.11,9491.41
+2024-02-18,HR,Training,746.9,1104.8
+2023-06-10,Marketing,Advertising,1105.25,2978.31
+2024-02-04,HR,Recruitment,449.76,574.14
+2023-04-07,Sales,Commissions,805.59,4160.73
+2023-07-13,Sales,Commissions,1677.63,8453.91
+2024-01-31,HR,Employee Welfare,867.56,759.75
+2023-01-21,Marketing,Branding,1534.68,3276.01
+2023-12-07,Finance,Auditing,897.49,1430.88
+2024-02-06,Sales,Commissions,1198.08,5884.5
+2023-03-15,Sales,Client Meetings,1457.81,6558.87
+2023-08-29,Operations,Logistics,1703.0,9838.32
+2023-05-04,HR,Employee Welfare,729.42,922.88
+2023-04-19,HR,Employee Welfare,697.68,622.43
+2024-01-21,Sales,Travel,1481.58,6886.94
+2024-02-23,Sales,Commissions,656.57,3481.84
+2023-09-11,Finance,Auditing,1070.45,2320.41
+2023-06-22,Sales,Commissions,1092.22,7097.33
+2023-06-06,Finance,Compliance,1062.06,2379.58
+2024-02-27,Finance,Compliance,220.84,474.48
+2023-02-28,HR,Training,675.33,982.03
+2023-04-30,HR,Training,541.35,823.09
+2023-05-26,Operations,Supplies,2306.89,11004.99
+2023-03-15,Marketing,Advertising,1216.64,3560.49
+2024-02-17,IT,Hardware,1789.19,4691.78
+2023-12-23,IT,Software,1040.73,3341.83
+2023-04-21,Finance,Compliance,408.72,594.05
+2023-10-29,Marketing,Branding,2003.16,7112.58
+2023-11-03,Marketing,Branding,985.45,2888.53
+2023-09-06,HR,Recruitment,664.15,678.16
+2023-06-06,Marketing,Campaigns,647.04,1841.78
+2024-01-27,IT,Hardware,1178.02,3717.43
+2023-06-03,HR,Recruitment,705.14,663.98
+2023-09-11,Marketing,Advertising,1155.95,3059.63
+2023-06-22,HR,Training,601.91,706.06
+2023-03-01,Marketing,Branding,1045.24,3637.22
+2023-02-24,IT,Software,1925.86,5217.81
+2023-12-01,Operations,Supplies,1882.08,9216.09
+2023-01-09,Operations,Logistics,1305.4,6030.08
+2023-05-14,Sales,Travel,1255.95,8134.04
+2023-03-26,Sales,Commissions,1704.48,8076.31
+2023-01-30,HR,Employee Welfare,546.41,471.09
+2023-12-26,IT,Hardware,1552.07,4935.07
+2023-05-25,Sales,Travel,751.28,2636.65
+2024-01-10,HR,Recruitment,985.27,1167.45
+2023-09-12,Finance,Compliance,721.98,1652.85
+2023-12-05,Operations,Supplies,1178.55,4219.28
+2024-02-27,Finance,Compliance,1451.91,1943.95
+2023-10-17,Marketing,Branding,1880.48,4016.78
+2024-01-28,HR,Employee Welfare,689.39,849.08
+2023-09-29,IT,Hardware,1502.18,3195.6
+2023-10-04,HR,Training,438.61,454.18
+2023-08-24,Marketing,Branding,1273.88,2967.21
+2024-01-21,Sales,Commissions,1192.16,6153.32
+2023-10-27,IT,Software,1493.98,2782.59
+2023-09-19,Finance,Compliance,905.89,1692.34
+2023-07-05,IT,Cloud Services,1618.53,3449.13
+2023-09-01,Finance,Auditing,1109.28,2212.52
+2024-01-28,HR,Recruitment,972.16,1279.5
+2024-01-16,IT,Hardware,1003.63,3205.89
+2023-09-27,Finance,Compliance,891.02,1958.7
+2023-04-11,IT,Cloud Services,1278.96,3377.96
+2023-08-04,Sales,Travel,1286.97,5323.62
+2023-06-16,Sales,Client Meetings,1031.5,3949.99
+2023-09-20,Sales,Commissions,856.0,4674.43
+2023-11-08,Finance,Consulting,995.66,1851.41
+2023-09-15,IT,Software,1242.98,2853.93
+2023-06-18,Sales,Travel,1625.79,9419.61
+2023-11-02,Marketing,Advertising,1218.03,4518.58
+2023-12-23,Operations,Supplies,1764.11,8414.88
+2023-08-22,Sales,Commissions,1506.46,6513.83
+2023-01-17,IT,Hardware,1696.65,5213.94
+2023-01-27,HR,Recruitment,801.97,754.02
+2023-08-28,HR,Training,570.3,584.33
+2023-03-25,IT,Software,1610.68,3356.85
+2023-10-23,Sales,Commissions,1333.52,5808.61
+2023-02-28,Operations,Logistics,2391.75,9812.82
+2023-03-03,Finance,Auditing,555.14,835.03
+2023-08-04,IT,Hardware,1300.12,2749.7
+2023-10-31,Finance,Consulting,917.02,2029.69
+2024-02-16,IT,Cloud Services,1331.97,2597.38
+2023-03-03,Sales,Client Meetings,1115.51,5876.12
+2023-08-15,Finance,Consulting,976.18,1928.11
+2024-01-05,HR,Employee Welfare,852.62,1184.03
+2023-09-27,HR,Training,530.22,554.24
+2023-09-07,Sales,Commissions,1307.58,5483.03
+2023-01-10,IT,Hardware,1445.91,4035.01
+2023-05-07,HR,Recruitment,541.6,837.45
+2023-12-20,Operations,Logistics,765.82,3976.67
+2024-01-19,Marketing,Branding,930.38,3265.45
+2023-01-17,Sales,Commissions,1001.6,4092.07
+2023-09-21,Finance,Compliance,823.64,1108.18
+2023-10-27,Marketing,Branding,1573.81,5661.63
+2023-07-21,Operations,Logistics,1649.06,7677.96
+2024-02-05,IT,Software,1395.59,3795.73
+2023-09-30,IT,Software,1208.18,2451.46
+2023-12-27,IT,Software,1954.33,5486.88
+2023-07-12,IT,Software,1700.8,3276.41
+2023-05-10,Finance,Consulting,1302.25,2480.97
+2023-09-28,Operations,Supplies,1531.4,6068.32
+2023-10-27,Sales,Travel,1326.7,5449.31
+2024-02-13,HR,Recruitment,706.3,933.68
+2023-03-14,HR,Training,746.6,631.89
+2023-03-02,IT,Hardware,1930.89,4470.55
+2023-09-02,Marketing,Advertising,1125.48,2760.94
+2023-03-11,HR,Training,831.59,1013.29
+2023-06-16,Marketing,Branding,1787.14,5869.32
+2023-07-13,Sales,Commissions,1539.73,8976.29
+2023-10-08,Marketing,Branding,1136.5,2628.0
+2023-08-11,Finance,Auditing,1159.64,2338.21
+2023-01-04,Sales,Client Meetings,1661.81,6091.61
+2023-01-25,Sales,Client Meetings,1318.38,4715.72
+2023-02-10,Marketing,Advertising,1687.13,3866.23
+2023-01-16,Marketing,Branding,1352.48,5192.89
+2023-08-01,Finance,Consulting,1135.42,2377.25
+2023-07-16,HR,Recruitment,684.7,638.65
+2023-05-15,Sales,Commissions,1582.48,9759.6
+2023-10-24,HR,Employee Welfare,666.91,971.87
+2023-07-11,Marketing,Advertising,1108.78,2901.45
+2023-10-02,IT,Software,1524.55,4054.02
+2023-07-23,HR,Recruitment,933.05,856.41
+2023-02-27,Operations,Supplies,726.75,3715.73
+2023-11-28,Operations,Maintenance,1846.25,9526.13
+2024-02-02,IT,Software,1752.68,5517.86
+2023-04-03,Marketing,Branding,1163.38,3607.08
+2023-11-20,Finance,Compliance,920.66,1393.15
+2023-07-08,IT,Hardware,1552.08,3124.04
+2023-08-24,HR,Training,655.67,622.94
+2023-12-04,Operations,Supplies,2176.95,7608.89
+2023-06-29,Operations,Maintenance,2744.16,13506.32
+2023-10-24,Finance,Auditing,1104.76,1957.32
+2023-01-13,IT,Software,1376.84,3754.62
+2023-04-25,Operations,Maintenance,1518.54,5097.97
+2023-05-22,HR,Training,1077.26,1265.66
+2023-01-30,HR,Training,648.52,696.42
+2023-01-23,Sales,Travel,901.17,4290.35
+2024-01-06,Finance,Compliance,950.5,1460.4
+2023-05-08,Sales,Commissions,1369.68,6573.44
+2024-01-25,HR,Recruitment,387.98,381.25
+2023-03-28,HR,Recruitment,919.24,983.96
+2023-07-14,Operations,Supplies,2144.37,11535.74
+2023-08-12,Marketing,Campaigns,906.4,2267.95
+2023-11-27,Sales,Travel,932.76,5911.35
+2024-02-22,Operations,Maintenance,1535.24,8371.62
+2023-08-31,HR,Recruitment,474.44,652.74
+2023-10-15,HR,Employee Welfare,634.97,601.73
+2023-07-02,Finance,Consulting,1167.25,2380.52
+2024-02-24,Finance,Compliance,649.3,1337.15
+2024-01-14,HR,Training,374.27,512.89
+2023-05-17,Sales,Client Meetings,1685.33,8735.66
+2023-09-07,Sales,Travel,1353.37,5954.36
+2023-12-13,Sales,Commissions,1500.97,8355.7
+2023-04-15,Sales,Travel,1538.16,9239.87
+2023-07-30,Marketing,Campaigns,1663.32,6239.98
+2024-02-07,Operations,Supplies,1685.5,6741.89
+2023-12-08,Marketing,Campaigns,1267.53,4852.67
+2023-09-04,HR,Recruitment,614.91,747.56
+2023-04-23,IT,Hardware,1553.65,3847.93
+2023-05-10,IT,Software,1354.61,4082.37
+2024-02-10,Operations,Logistics,2330.01,7931.96
+2023-10-13,Finance,Consulting,853.07,1309.45
+2023-04-15,Sales,Commissions,1003.48,4621.13
+2023-12-30,Operations,Logistics,1518.04,6791.65
+2023-06-22,Finance,Compliance,1125.59,1580.38
+2023-07-29,Operations,Logistics,1407.19,4934.71
+2024-02-28,HR,Training,304.24,292.15
+2023-03-12,Operations,Maintenance,1076.01,3647.92
+2023-08-07,Finance,Auditing,1029.5,1910.96
+2023-08-06,IT,Cloud Services,712.66,1721.48
+2023-06-07,Sales,Client Meetings,708.93,2942.64
+2024-02-01,Sales,Commissions,980.91,4733.42
+2023-09-16,Operations,Logistics,1353.61,6310.53
+2023-04-14,Sales,Commissions,1610.03,8961.22
+2023-09-28,Operations,Logistics,1054.97,4219.04
+2023-01-08,Sales,Client Meetings,1123.03,3967.84
+2023-01-31,Marketing,Campaigns,1288.93,4409.96
+2024-01-22,IT,Cloud Services,1345.69,2403.63
+2023-10-16,HR,Recruitment,206.05,177.59
+2023-10-27,IT,Software,2107.15,6458.21
+2024-01-11,Sales,Travel,1641.68,9420.38
+2023-01-21,Sales,Commissions,1220.58,6594.4
+2023-03-17,IT,Cloud Services,1790.99,4337.63
+2023-12-08,Finance,Auditing,1128.62,2477.79
+2023-08-06,Marketing,Campaigns,1014.66,3774.5
+2023-09-07,HR,Employee Welfare,312.99,290.3
+2023-04-15,Sales,Travel,867.07,3936.76
+2024-01-26,Finance,Compliance,1087.41,2324.09
+2023-10-31,Sales,Commissions,828.74,4445.49
+2024-02-17,IT,Cloud Services,819.13,1491.99
+2023-04-20,Sales,Travel,1206.24,7242.76
+2023-03-27,HR,Training,544.8,685.27
+2023-09-28,Operations,Logistics,1739.49,8402.99
+2023-08-22,Sales,Client Meetings,990.53,5229.36
+2023-07-20,IT,Cloud Services,1135.15,2038.93
+2023-09-03,Marketing,Campaigns,1018.12,2839.2
+2023-02-24,Marketing,Campaigns,1609.95,5235.83
+2023-04-18,HR,Training,678.37,741.58
+2023-02-16,Sales,Travel,822.64,4940.55
+2023-06-27,Marketing,Advertising,1488.11,3933.54
+2023-12-04,HR,Recruitment,759.08,1130.41
+2023-12-15,Finance,Compliance,1169.43,1504.81
+2023-12-31,Finance,Auditing,1192.3,1822.61
+2023-06-27,Operations,Logistics,1451.36,6254.55
+2023-12-09,Marketing,Advertising,1031.73,3866.23
+2023-06-22,Finance,Consulting,958.61,2079.54
+2023-04-01,Finance,Auditing,683.7,1311.66
+2023-10-28,IT,Cloud Services,2110.17,4283.89
+2023-05-08,IT,Cloud Services,2340.34,5076.57
+2023-05-13,Marketing,Branding,698.22,2205.64
+2023-04-27,Marketing,Campaigns,1091.47,2981.97
+2023-06-15,Finance,Consulting,730.01,1356.42
+2023-08-05,Operations,Logistics,1732.03,7218.18
+2023-01-30,Operations,Logistics,2039.55,7928.37
+2023-12-01,Operations,Maintenance,1198.67,5697.58
+2023-03-18,Sales,Commissions,1763.32,7253.22
+2023-05-24,Finance,Consulting,1399.71,2615.3
+2023-09-10,Marketing,Advertising,1400.98,3652.33
+2023-04-06,Sales,Commissions,1297.67,4573.92
+2024-02-27,HR,Training,530.75,680.89
+2023-02-22,HR,Employee Welfare,443.9,474.49
+2023-12-04,IT,Cloud Services,1705.89,3093.63
+2023-03-06,Operations,Logistics,1824.26,7458.83
+2023-12-26,Finance,Consulting,788.18,1091.9
+2024-02-20,Finance,Auditing,908.41,1867.36
+2023-10-10,IT,Hardware,1566.29,4960.82
+2023-02-22,HR,Employee Welfare,501.91,652.86
+2023-08-30,HR,Recruitment,1040.15,883.64
+2023-02-28,IT,Software,1445.49,2778.18
+2023-10-29,Finance,Consulting,1086.85,2339.45
+2023-12-19,Operations,Supplies,1875.11,6740.3
+2023-05-16,HR,Training,703.83,671.09
+2023-09-23,HR,Employee Welfare,720.98,693.81
+2023-07-31,Finance,Compliance,1047.49,1878.11
+2023-11-06,Marketing,Campaigns,1728.14,5882.65
+2023-09-17,HR,Recruitment,630.89,654.35
+2023-03-20,Marketing,Campaigns,1212.23,4252.09
+2023-09-04,Finance,Consulting,1074.14,1772.05
+2023-04-09,Sales,Commissions,1343.47,7640.35
+2023-04-27,Operations,Supplies,1358.92,4790.81
+2023-08-08,HR,Training,648.81,973.62
+2023-02-15,Operations,Supplies,1371.58,7590.37
+2023-09-30,Sales,Client Meetings,1069.5,4964.35
+2023-02-27,Finance,Compliance,664.19,1039.4
+2023-04-05,IT,Software,1451.34,4696.37
+2023-01-23,Finance,Consulting,993.82,1524.72
+2023-02-09,HR,Employee Welfare,603.97,571.38
+2023-07-17,HR,Recruitment,385.1,338.27
+2024-01-26,IT,Hardware,1628.16,4913.79
+2024-02-14,HR,Training,450.28,513.33
+2024-02-15,Finance,Auditing,847.44,1914.86
+2024-01-13,Marketing,Campaigns,1419.93,3725.27
+2023-02-28,Marketing,Campaigns,1071.33,3272.01
+2023-04-29,HR,Recruitment,808.09,1024.72
+2023-11-12,IT,Cloud Services,1495.49,3357.31
+2023-08-25,Operations,Maintenance,1566.85,6900.24
+2024-02-08,Operations,Logistics,877.5,4898.18
+2024-01-24,Marketing,Branding,2514.69,6294.3
+2023-12-31,Marketing,Advertising,1759.43,5016.93
+2023-10-12,Marketing,Campaigns,1313.05,3389.15
+2023-07-11,Operations,Logistics,2464.81,10583.84
+2023-03-18,Finance,Consulting,776.14,1706.64
+2023-05-17,Sales,Commissions,1228.49,5329.12
+2023-11-29,Operations,Logistics,1375.74,6883.12
+2023-12-31,Finance,Compliance,775.85,1805.44
+2023-01-13,Sales,Client Meetings,1333.92,7985.78
+2023-12-17,Sales,Commissions,1765.9,10891.29
+2024-01-29,HR,Employee Welfare,923.8,1157.51
+2023-07-04,Sales,Travel,1443.24,6851.21
+2023-08-21,Marketing,Branding,1705.2,5259.95
+2023-11-16,IT,Cloud Services,930.08,2600.03
+2024-01-07,Operations,Maintenance,1386.59,6899.46
+2023-06-23,Sales,Commissions,1521.46,9656.44
+2023-09-08,HR,Recruitment,692.59,748.93
+2024-02-17,Marketing,Campaigns,1688.78,5796.02
+2023-03-12,Sales,Commissions,1252.78,4914.87
+2023-01-16,IT,Software,2099.49,4355.08
+2023-07-12,HR,Training,543.14,600.11
+2023-11-01,Finance,Compliance,1049.72,1549.47
+2023-01-08,HR,Training,868.71,1219.52
+2023-08-04,IT,Cloud Services,2466.4,5570.63
+2023-07-05,Operations,Maintenance,1739.37,7739.23
+2023-07-15,Operations,Supplies,1467.9,6796.59
+2023-04-30,Operations,Maintenance,1715.73,8703.11
+2024-01-28,Operations,Logistics,2327.21,10879.68
+2023-04-27,HR,Employee Welfare,630.06,751.7
+2023-12-17,IT,Software,1194.55,2864.58
+2023-12-15,Sales,Commissions,1064.24,4822.2
+2023-02-27,Operations,Maintenance,1770.37,8064.8
+2023-02-08,Operations,Maintenance,1503.68,4885.92
+2024-02-23,Finance,Compliance,559.95,771.44
+2024-01-26,Finance,Consulting,1162.69,1911.33
+2023-05-22,IT,Cloud Services,886.78,1611.13
+2023-06-01,Sales,Commissions,1185.44,6028.05
+2023-03-10,IT,Software,1414.04,4325.82
+2024-02-06,Sales,Commissions,581.31,2298.09
+2023-04-21,Finance,Compliance,1069.79,2314.38
+2023-06-11,Marketing,Campaigns,1279.98,4308.35
+2023-10-14,Sales,Commissions,1330.96,4791.68
+2024-01-25,IT,Cloud Services,1565.56,4748.77
+2023-03-27,HR,Recruitment,576.47,810.38
+2024-01-05,Finance,Consulting,1293.59,2607.26
+2023-05-18,Operations,Maintenance,2237.72,11643.97
+2023-05-16,Operations,Supplies,2463.48,13817.71
+2023-10-21,Marketing,Branding,997.19,3472.77
+2024-01-20,HR,Recruitment,411.71,638.17
+2023-04-21,Finance,Compliance,765.25,1280.64
+2023-09-09,HR,Recruitment,821.03,858.84
+2024-01-21,Operations,Supplies,1674.57,8720.62
+2023-10-12,IT,Hardware,600.75,1907.64
+2023-08-24,HR,Employee Welfare,424.8,521.53
+2023-11-10,Sales,Commissions,897.09,5279.74
+2023-07-28,IT,Hardware,1910.01,5313.97
+2023-07-24,IT,Hardware,1092.53,2148.69
+2023-12-03,Operations,Logistics,1374.43,6477.04
+2024-02-22,Operations,Logistics,1236.66,4686.16
+2023-01-25,Operations,Supplies,1376.85,4701.85
+2023-11-09,Finance,Consulting,985.76,1426.47
+2023-05-30,IT,Hardware,927.92,2399.08
+2024-02-01,Finance,Consulting,1617.81,3697.44
+2023-08-15,HR,Employee Welfare,536.75,496.26
+2023-04-22,Finance,Consulting,843.09,1411.89
+2023-04-27,IT,Software,1165.13,2480.69
+2023-07-08,Sales,Client Meetings,1275.07,7372.96
+2023-04-16,Sales,Client Meetings,1311.28,5629.86
+2023-06-30,Marketing,Branding,1176.03,3949.09
+2023-04-26,HR,Recruitment,562.66,733.69
+2024-02-15,IT,Hardware,1816.7,5273.62
+2023-12-30,Operations,Logistics,1808.07,9883.96
+2023-12-19,Sales,Travel,1344.57,6316.64
+2023-03-07,Operations,Supplies,1410.05,6380.42
+2023-09-03,IT,Cloud Services,1406.95,4185.48
+2024-02-23,Marketing,Campaigns,1074.86,2754.42
+2024-02-03,Sales,Commissions,1767.38,11253.97
+2024-01-07,Marketing,Advertising,1244.4,3835.25
+2023-12-30,HR,Training,720.51,718.97
+2023-04-18,IT,Software,1301.96,3977.7
+2023-12-30,Sales,Client Meetings,1247.31,5948.53
+2023-11-11,Operations,Logistics,2165.73,9571.81
+2023-01-11,Sales,Commissions,1422.11,7011.54
+2023-12-16,HR,Recruitment,469.41,488.2
+2023-09-17,Finance,Auditing,903.84,1703.01
+2024-02-23,IT,Cloud Services,1687.45,3219.66
+2023-08-19,Marketing,Campaigns,1070.69,3706.31
+2023-08-01,Sales,Commissions,1960.91,11412.35
+2023-04-22,Sales,Travel,1343.82,6437.63
+2023-10-30,Marketing,Campaigns,1505.3,4081.6
+2023-01-22,Finance,Compliance,868.68,1134.08
+2023-11-26,HR,Training,768.77,940.91
+2023-01-07,HR,Employee Welfare,779.88,1011.11
+2023-03-15,Finance,Consulting,889.2,1690.5
+2023-12-01,Finance,Compliance,934.21,1708.57
+2023-11-15,Marketing,Campaigns,1142.85,4323.96
+2023-06-29,IT,Hardware,1862.31,4833.09
+2024-01-11,IT,Hardware,1941.37,5221.65
+2024-01-17,Operations,Logistics,1426.34,6339.5
+2023-05-28,Operations,Maintenance,2259.98,9891.72
+2023-02-27,Operations,Logistics,2255.74,10908.63
+2023-07-28,Operations,Maintenance,2462.21,8552.16
+2023-05-15,Operations,Logistics,1234.29,4284.16
+2023-12-07,Operations,Maintenance,2501.86,10245.38
+2023-11-07,Marketing,Advertising,1065.01,3761.88
+2023-01-24,IT,Software,1228.81,3372.59
+2023-05-05,IT,Software,1637.48,3890.95
+2023-10-29,Marketing,Campaigns,1229.28,4631.7
+2024-01-15,IT,Cloud Services,1419.88,4367.32
+2023-08-03,Finance,Consulting,1022.02,2217.41
+2023-03-28,IT,Hardware,1277.39,2844.96
+2023-02-18,Finance,Consulting,1178.81,1897.19
+2023-08-05,HR,Employee Welfare,601.11,749.71
+2023-03-31,IT,Hardware,1994.23,4734.5
+2023-10-09,HR,Training,569.07,515.24
+2024-02-08,Marketing,Advertising,1625.9,5832.53
+2023-01-14,Marketing,Advertising,1055.5,3259.89
+2024-02-22,IT,Hardware,1540.41,4647.99
+2023-05-18,Finance,Auditing,937.53,2147.25
+2023-02-02,HR,Employee Welfare,654.26,642.01
+2023-04-18,IT,Cloud Services,1473.68,2800.06
+2023-04-05,Operations,Logistics,1512.77,6346.53
+2024-01-30,Sales,Commissions,1233.64,5913.16
+2024-01-10,HR,Training,760.79,641.11
+2023-09-21,Sales,Commissions,1476.34,6945.54
+2023-01-07,IT,Cloud Services,1199.92,2134.23
+2023-05-05,IT,Cloud Services,1292.74,3886.76
+2023-01-06,HR,Recruitment,597.69,878.03
+2023-01-22,HR,Training,652.82,697.34
+2023-12-12,Finance,Compliance,1290.83,2363.49
+2023-08-27,Operations,Logistics,2063.24,11537.27
+2023-01-01,Sales,Travel,1079.48,4844.05
+2023-02-17,HR,Training,704.43,698.57
+2023-05-07,Marketing,Advertising,1811.21,6433.08
+2023-05-14,Sales,Commissions,624.26,2298.13
+2023-07-14,Sales,Client Meetings,679.24,2892.05
+2024-01-20,Operations,Supplies,2537.58,14557.66
+2023-01-12,IT,Cloud Services,1474.18,4461.8
+2023-10-17,HR,Employee Welfare,641.72,835.93
+2023-02-12,Marketing,Campaigns,1356.31,3815.09
+2023-03-15,Marketing,Advertising,1234.31,2947.39
+2023-10-29,HR,Employee Welfare,873.8,1054.78
+2023-10-09,Marketing,Advertising,1575.72,3358.16
+2023-03-14,Finance,Consulting,841.01,1231.88
+2023-06-20,Operations,Supplies,1405.4,5684.5
+2023-10-28,HR,Training,707.5,805.74
+2023-09-22,Marketing,Campaigns,1357.0,3837.28
+2023-02-09,Sales,Client Meetings,1044.81,3758.32
+2023-09-30,Operations,Maintenance,1684.17,5540.33
+2023-02-22,HR,Training,649.55,802.5
+2023-09-19,Operations,Supplies,1357.14,7105.75
+2023-07-16,HR,Employee Welfare,770.41,745.44
+2023-02-05,HR,Recruitment,735.54,644.22
+2024-02-22,IT,Hardware,1258.76,3635.79
+2023-12-07,Operations,Maintenance,2068.61,11923.94
+2023-09-20,Sales,Client Meetings,887.24,5489.15
+2023-11-26,HR,Recruitment,819.66,967.68
+2024-01-09,Marketing,Branding,1557.09,4109.96
+2023-08-13,IT,Hardware,1779.76,5714.65
+2023-03-24,HR,Employee Welfare,736.26,973.78
+2023-01-22,Finance,Consulting,639.72,994.35
+2024-01-29,HR,Training,870.24,1235.1
+2024-01-28,HR,Employee Welfare,548.69,698.48
+2023-05-11,HR,Training,552.16,721.63
+2023-03-13,HR,Recruitment,774.73,722.96
+2023-04-21,Finance,Auditing,1190.82,2366.48
+2023-10-11,Marketing,Advertising,1287.25,2734.88
+2023-10-16,HR,Training,604.58,919.86
+2023-03-02,Finance,Consulting,738.4,1418.47
+2023-02-07,Finance,Auditing,570.97,765.77
+2023-02-28,Finance,Auditing,897.39,1790.86
+2024-01-27,Marketing,Branding,1215.02,3762.38
+2023-08-02,IT,Hardware,2422.78,6238.62
+2023-01-29,HR,Recruitment,698.37,908.01
+2023-05-31,Sales,Travel,1055.94,6566.21
+2023-08-23,Operations,Supplies,2003.25,8016.66
+2023-04-03,Operations,Logistics,1650.42,8133.74
+2023-04-26,IT,Software,815.32,2305.25
+2023-01-03,Finance,Consulting,1250.57,2280.04
+2023-06-24,Operations,Supplies,1479.1,7366.31
+2023-02-07,Finance,Auditing,274.27,367.87
+2023-03-08,Operations,Supplies,1638.25,6837.84
+2023-10-23,Sales,Travel,756.37,3895.99
+2023-04-10,Finance,Auditing,1066.12,1714.73
+2023-05-19,Operations,Logistics,1693.21,9761.79
+2023-10-19,Finance,Consulting,926.08,1269.71
+2023-12-02,Sales,Client Meetings,1373.2,8626.19
+2023-08-20,Sales,Travel,1119.51,6524.58
+2023-11-17,Marketing,Advertising,1259.98,4406.22
+2023-07-01,IT,Hardware,1657.6,4295.95
+2024-01-31,Sales,Travel,1547.28,8352.51
+2023-03-06,HR,Employee Welfare,697.86,606.0
+2023-11-18,HR,Employee Welfare,621.56,812.28
+2023-04-05,Finance,Consulting,1082.56,2190.79
+2023-09-05,Marketing,Branding,1225.0,4523.33
+2024-01-21,Operations,Maintenance,1733.18,10091.7
+2023-06-16,Sales,Client Meetings,1308.15,5417.96
+2023-04-09,HR,Training,588.93,871.19
+2023-04-27,HR,Training,628.12,929.78
+2023-11-28,HR,Employee Welfare,198.63,221.61
+2023-01-15,Marketing,Branding,1280.78,3355.91
+2023-09-18,Finance,Compliance,798.01,1625.74
+2023-01-07,Finance,Consulting,549.43,900.69
+2023-03-08,Finance,Consulting,738.27,1248.67
+2024-02-11,HR,Recruitment,779.66,1199.46
+2023-11-16,Operations,Maintenance,1421.62,7486.25
+2023-08-09,HR,Training,698.78,895.38
+2023-03-04,Sales,Commissions,947.73,4479.41
+2023-01-19,HR,Employee Welfare,616.74,584.74
+2023-12-23,Operations,Logistics,1318.43,4381.71
+2024-01-10,Operations,Supplies,1804.44,10110.03
+2023-01-31,Marketing,Branding,1531.08,3798.36
+2023-10-15,Marketing,Branding,1353.79,4768.56
+2024-02-08,HR,Training,404.67,354.55
+2023-08-14,Sales,Commissions,1040.39,6233.75
+2023-10-04,Operations,Logistics,1988.98,10827.21
+2024-01-04,Marketing,Advertising,1168.1,2800.61
+2023-02-08,Operations,Maintenance,2065.13,10676.21
+2023-09-19,Operations,Maintenance,2283.18,10591.75
+2023-11-24,Operations,Logistics,1701.91,7847.3
+2023-11-01,Marketing,Campaigns,1357.45,4471.73
+2023-08-27,Sales,Travel,1033.18,5900.75
+2023-09-27,IT,Cloud Services,1901.8,3985.48
+2023-08-30,IT,Software,572.83,1466.91
+2023-08-31,Sales,Commissions,1394.59,7293.3
+2023-05-06,Marketing,Campaigns,782.36,3011.82
+2023-11-03,HR,Recruitment,744.92,626.44
+2023-02-26,HR,Recruitment,568.2,764.05
+2023-01-24,IT,Software,1966.89,4816.82
+2023-08-03,Marketing,Branding,1281.33,3307.39
+2023-04-24,Marketing,Campaigns,1752.36,3878.73
+2023-08-20,IT,Hardware,981.95,1985.74
+2023-03-07,Finance,Auditing,633.62,886.9
+2023-10-24,Sales,Commissions,1270.69,4470.61
+2023-09-25,Operations,Maintenance,1224.13,3996.56
+2023-04-18,HR,Training,639.95,913.94
+2023-04-07,Marketing,Branding,1818.02,5351.24
+2023-05-13,HR,Training,526.9,745.1
+2023-04-28,Finance,Compliance,864.97,1493.5
+2023-11-28,HR,Training,445.43,568.32
+2023-07-06,Operations,Supplies,1183.76,4374.26
+2023-10-24,HR,Recruitment,482.19,554.61
+2023-07-26,Finance,Compliance,1333.63,2876.03
+2023-02-24,Finance,Consulting,792.95,1433.13
+2023-09-10,HR,Recruitment,780.94,1101.82
+2023-02-24,Marketing,Branding,1047.42,3927.76
+2023-02-22,Operations,Logistics,1506.34,8085.4
+2023-01-16,Sales,Commissions,1321.48,8520.2
+2023-06-15,Marketing,Advertising,975.6,2402.52
+2023-05-19,Marketing,Branding,1352.87,3894.58
+2023-03-26,IT,Hardware,1039.56,2482.44
+2024-02-06,Sales,Travel,843.08,5046.23
+2023-06-24,Finance,Auditing,1428.18,2163.14
+2023-07-27,Operations,Logistics,1477.07,6262.7
+2023-06-22,Sales,Travel,1212.24,6649.52
+2024-01-15,IT,Cloud Services,1911.03,3968.44
+2023-10-20,Finance,Consulting,1388.42,2947.94
+2023-09-04,IT,Software,1353.87,3357.1
+2023-04-25,Operations,Logistics,1656.53,5731.04
+2024-02-25,Sales,Commissions,1449.24,7843.51
+2023-12-16,Marketing,Campaigns,860.78,2978.86
+2023-06-05,Finance,Auditing,1432.37,2836.4
+2023-07-01,Finance,Consulting,777.6,1029.77
+2023-01-08,Finance,Consulting,1150.0,1585.28
+2023-06-06,Marketing,Campaigns,2003.22,5450.35
+2023-02-22,IT,Software,659.17,1312.08
+2023-08-12,Operations,Maintenance,2013.54,10813.82
+2023-04-30,Marketing,Campaigns,1056.02,3232.27
+2024-02-17,IT,Cloud Services,1246.94,3830.86
+2023-03-23,HR,Employee Welfare,456.17,393.52
+2024-01-11,Finance,Compliance,522.21,972.5
+2023-02-11,Marketing,Campaigns,552.32,1543.25
+2024-02-05,Marketing,Advertising,1128.65,4189.49
+2023-08-04,Finance,Consulting,920.38,1259.57
+2023-05-18,Finance,Auditing,1135.16,2639.55
+2024-02-14,Finance,Auditing,1344.22,2514.14
+2023-02-05,Marketing,Branding,1587.6,4020.73
+2023-08-18,Operations,Supplies,1728.09,6782.12
+2023-04-06,HR,Employee Welfare,802.3,711.01
